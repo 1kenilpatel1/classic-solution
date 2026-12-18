@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Solution — Home and property inspection</title>
+<meta name="claude:search" content="A multi-page website for a home and property inspection company: a scroll-driven thermal-camera story on the home page, ten service pages, about, RERA guide, case studies, insights, gallery, reviews and a booking form. Navy and green design with Space Grotesk headings and monospace labels. Similar to a business site for thermal imaging, damp and seepage detection, electrical and energy audits.">
+<meta name="description" content="Classic Solution: professional home and property inspection in India. Thermal imaging, damp and seepage detection, electrical safety, construction finishing, NRI property care, energy audits and GPR.">
+<meta name="theme-color" content="#002C54">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Classic Solution — Home and property inspection">
+<meta property="og:description" content="We find the exact source of damp, leaks and electrical faults without breaking walls. Thermal imaging, moisture mapping and 150+ point inspections.">
+<meta property="og:image" content="img/s-damp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#002C54;--navy2:#001E3A;--deep:#061222;--acc:#D31145;--acc2:#B50E3B;--accd:#D31145;--accL:#FF8AA6;--ink:#33425C;--tint:#FCE8EE;--bg:#F6F9FD;--line:#DDE5EF;--mut:#4A5A75;--soft:#D3DEEA;--red:#FF4D2E;--hdr:68px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hdr) + 12px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Space Grotesk",sans-serif;margin:0;letter-spacing:-.01em;color:var(--navy)}
+.navy h1,.navy h2,.navy h3,.deep h3,.phero h1,.card h1,.card h2,.tri h3,.quote h3,.ft h4,.ctaband h2{color:#fff}
+p{margin:0}a{color:var(--acc)}a:hover{color:var(--acc2)}
+.navy a:not(.btn),.phero a:not(.btn){color:var(--accL)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mono{font-family:"JetBrains Mono",monospace}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<style>
+.hdr{position:sticky;top:0;z-index:50;height:var(--hdr);background:#fff;color:var(--navy);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 clamp(16px,4vw,48px);box-shadow:0 2px 12px rgba(0,44,84,.06)}
+.logo{display:flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none}
+.logo:hover{color:var(--navy)}
+.logo img{height:50px;width:auto;display:block}
+.ft .logo{color:#fff}.ft .logo b{color:#fff}
+.logo b{font-family:"Space Grotesk",sans-serif;font-size:19px;letter-spacing:-.01em;display:block;line-height:1.1}
+.logo b{color:var(--navy)}.logo small{display:block;font-size:11.5px;color:var(--ink);line-height:1.2}
+.ft .logo small{color:#B9C8D8}
+.nav{display:flex;align-items:center;gap:4px;font-size:15px;font-weight:500}
+.nav>a,.nav>.dd>button{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;background:none;border:0;font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.nav>a:hover,.nav>.dd>button:hover,.nav a.on,.nav .dd.on>button{background:var(--bg);color:var(--navy)}
+.nav a.on,.nav .dd.on>button{box-shadow:inset 0 -2px 0 var(--acc)}
+.dd{position:relative}
+.mega{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:10px;display:none}
+.mega-in{border:1px solid var(--line)}
+.dd:hover .mega,.dd:focus-within .mega,.dd.open .mega{display:block}
+.mega-in{background:#fff;color:var(--navy);border-radius:16px;box-shadow:0 24px 60px rgba(6,18,34,.35);padding:22px;display:grid;grid-template-columns:repeat(3,220px);gap:20px}
+.mega h4{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.08em;color:var(--accd);font-weight:500;margin-bottom:8px}
+.mega a{display:flex;gap:10px;align-items:flex-start;color:var(--navy);text-decoration:none;padding:8px;border-radius:10px;font-size:14.5px;font-weight:600;line-height:1.3}
+.mega a span{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-top:2px}
+.mega a:hover{background:var(--bg);color:var(--navy)}
+.mega a svg{flex:none;margin-top:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:#fff;text-decoration:none;font:inherit;font-weight:600;padding:12px 20px;border-radius:8px;min-height:48px;border:0;cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{background:var(--acc2);color:#fff}
+.btn.sm{min-height:44px;padding:10px 16px;font-size:15px}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:rgba(255,255,255,.08);color:#fff}
+.btn.line{background:#fff;color:var(--navy);border:1px solid #B9C6D3}
+.btn.line:hover{border-color:var(--navy);color:var(--navy)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--navy);border-radius:8px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center}
+.drawer{position:fixed;inset:var(--hdr) 0 0 0;background:#fff;z-index:49;overflow:auto;padding:16px 20px 40px;display:none}
+.drawer.open{display:block}
+.drawer a{display:block;color:var(--navy);text-decoration:none;padding:13px 4px;border-bottom:1px solid var(--line);font-size:17px}
+.drawer h4{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.08em;color:var(--acc);font-weight:500;margin:22px 0 4px}
+.drawer .sub a{font-size:15.5px;color:var(--ink);padding:11px 4px}
+@media (max-width:1080px){.nav{display:none}.burger{display:inline-flex}.hdr .cta-h{display:none}}
+@media (min-width:1081px){.drawer{display:none!important}}
+</style>
+<header class="hdr">
+  <a class="logo" href="#home" aria-label="Classic Solution home">
+    <img src="img/logo.png" alt="" width="56" height="50">
+    <span><b>Classic Solution</b><small>Home &amp; property inspection</small></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#home" data-nav="home">Home</a>
+    <div class="dd" data-nav="services">
+      <button type="button" aria-haspopup="true" aria-expanded="false" id="ddBtn">Services <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+      <div class="mega"><div class="mega-in" id="megaMenu"></div></div>
+    </div>
+    <a href="#about" data-nav="about">About</a>
+    <a href="#rera" data-nav="rera">RERA</a>
+    <a href="#cases" data-nav="cases">Case studies</a>
+    <a href="#insights" data-nav="insights">Insights</a>
+    <a href="#gallery" data-nav="gallery">Gallery</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+  <div style="display:flex;gap:10px;align-items:center">
+    <a class="btn sm cta-h" href="#contact">Book inspection</a>
+    <button class="burger" type="button" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<div class="drawer" id="drawer">
+  <a href="#home">Home</a>
+  <h4>SERVICES</h4><div class="sub" id="drawerSvc"></div>
+  <h4>COMPANY</h4>
+  <a href="#about">About us</a><a href="#rera">RERA guide</a><a href="#cases">Case studies</a><a href="#insights">Insights &amp; news</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews &amp; clients</a><a href="#contact">Contact</a>
+  <div style="margin-top:24px"><a class="btn" href="#contact" style="border:0;display:flex;color:#fff">Book an inspection</a></div>
+</div>
+
+<main id="main">
+
+<!-- ============ HOME ============ -->
+<style>
+.story{position:relative;height:6000px;background:var(--navy)}
+.stage{position:sticky;top:var(--hdr);height:clamp(560px,calc(100vh - var(--hdr)),900px);overflow:hidden;background:#d9d6cf}
+.box{position:absolute;z-index:0;will-change:transform}
+.box>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.box.cu{z-index:1;opacity:0}
+.box svg{position:absolute;inset:0;width:100%;height:100%}
+.cam{position:absolute;border:9px solid #14171b;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08);opacity:0;pointer-events:none}
+.cam .hud{position:absolute;left:8px;right:8px;top:6px;display:flex;justify-content:space-between;font:11px "JetBrains Mono",monospace;color:#fff;text-shadow:0 1px 2px #000;letter-spacing:.04em}
+.cam .hud span:last-child{color:#FF6B6B}
+.cam b{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border:2px solid #fff;border-radius:50%}
+.cam b::before,.cam b::after{content:"";position:absolute;background:#fff;left:50%;top:-10px;bottom:-10px;width:2px;margin-left:-1px}.cam b::after{top:50%;bottom:auto;left:-10px;right:-10px;width:auto;height:2px;margin:-1px 0 0}
+.cam .scale{position:absolute;left:10px;right:10px;bottom:8px;height:6px;border-radius:2px;background:linear-gradient(90deg,#000004,#3B0F70,#8C2981,#DE4968,#FE9F6D,#FCFDBF)}
+.tag{position:absolute;z-index:3;left:0;top:0;opacity:0;pointer-events:none;background:#002C54;color:#fff;font:600 15px/1.2 Inter,sans-serif;padding:10px 14px;border-radius:9px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.tag.rd{background:rgba(6,18,34,.78);font:500 13px "JetBrains Mono",monospace;display:flex;align-items:center;gap:8px;padding:7px 11px}
+.tag.rd i{width:16px;height:16px;border:2px solid #fff;border-radius:50%;position:relative}
+.tag.red{background:#E0242F;text-align:center}.tag.red small{display:block;font:500 11.5px "JetBrains Mono",monospace;letter-spacing:.08em;margin-bottom:3px}
+.tag.ok{background:#002C54;display:flex;align-items:center;gap:10px}.tag.ok b{width:26px;height:26px;border-radius:50%;background:#D31145;display:flex;align-items:center;justify-content:center;font-size:15px}
+.ring{position:absolute;z-index:3;left:0;top:0;width:44px;height:44px;margin:-22px;border-radius:50%;border:4px solid #FF4D2E;opacity:0;pointer-events:none}
+.ring::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:4px solid #FF4D2E;animation:pulse 1.6s ease-out infinite}
+@keyframes pulse{from{transform:scale(.7);opacity:1}to{transform:scale(2.4);opacity:0}}
+@keyframes drip{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(110px);opacity:0}}
+.drip{animation:drip 1.5s ease-in infinite}.drip.d2{animation-delay:.75s}
+.shade{position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(0,22,43,.88) 0%,rgba(0,22,43,.66) 30%,rgba(0,22,43,0) 50%);pointer-events:none}
+.mpanel{display:none}
+.pill{position:absolute;top:22px;right:clamp(16px,4vw,48px);z-index:4;display:flex;align-items:center;gap:8px;background:rgba(6,18,34,.82);color:#fff;padding:10px 14px;border-radius:999px;font:13px "JetBrains Mono",monospace;letter-spacing:.04em}
+.pill i{width:8px;height:8px;border-radius:50%;background:#F5F5F0}
+.card{position:absolute;left:clamp(16px,5vw,80px);top:50%;transform:translateY(-50%);width:min(500px,calc(100% - 32px));z-index:5;color:#fff;display:flex;flex-direction:column;gap:16px}
+.card .k{font:13px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--accL)}
+.card h1{font-weight:700;font-size:clamp(34px,4vw,54px);line-height:1.05;letter-spacing:-.02em}
+.card h2{font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.1}
+.card p{font-size:17px;line-height:1.55;color:#E1E9F2}
+.card ul{margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.8}
+.steps{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:5;display:flex;gap:2px;background:rgba(6,18,34,.85);padding:6px;border-radius:999px}
+.steps button{display:flex;align-items:center;gap:10px;background:transparent;border:0;color:#fff;font:inherit;font-size:14px;padding:8px 16px;min-height:44px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.steps button span{font:12px "JetBrains Mono",monospace;color:#B9C8D8}
+.steps button em{font-style:normal}
+.steps button[aria-current=step]{background:rgba(255,255,255,.14);font-weight:600}
+.steps button[aria-current=step] span{color:var(--accL)}
+.steps .bar{display:none}
+.prog{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--acc);z-index:5}
+@media (min-width:761px) and (max-height:680px){.steps{display:none}}
+@media (max-width:760px){
+.story{height:5200px}
+.stage{--split:.55;--sh:calc(100vh - var(--hdr));height:var(--sh);max-height:none;background:var(--navy)}
+@supports (height:100svh){.stage{--sh:calc(100svh - var(--hdr))}}
+.shade{display:none}
+.mpanel{display:block;position:absolute;left:0;right:0;bottom:0;top:calc(var(--split) * 100%);background:var(--navy);z-index:4;box-shadow:0 -24px 30px -6px rgba(0,44,84,.55)}
+.card{top:calc(var(--split) * 100%);bottom:0;left:0;right:0;width:auto!important;transform:none;padding:46px 20px 18px;gap:10px;overflow:hidden}
+.card .k{font-size:11.5px}
+.card h1{font-size:clamp(24px,7.2vw,31px);line-height:1.08}
+.card h2{font-size:clamp(22px,6.2vw,27px)}
+.card p{font-size:15px;line-height:1.5}
+.card ul{font-size:14px;line-height:1.6}
+.card .btn{min-height:46px}
+.card .btns .ghost{display:none}
+.cam{border-width:6px;border-radius:12px}.cam .hud{font-size:9.5px}
+.tag{font-size:13px;padding:8px 11px}.tag.rd{font-size:11.5px}
+.pill{top:10px;right:10px;font-size:10.5px;padding:6px 10px}
+.prog{display:none}
+.steps{top:calc(var(--split) * 100% + 4px);bottom:auto;left:16px;right:16px;transform:none;background:none;padding:0;gap:6px;border-radius:0}
+.steps button{flex:1;min-height:36px;padding:0;border-radius:0;background:none!important;flex-direction:column;align-items:stretch;justify-content:center;gap:0}
+.steps button span,.steps button em{display:none}
+.steps .bar{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
+.steps .bar i{display:block;height:100%;width:0;background:var(--acc)}
+body.instory .fab{opacity:0;pointer-events:none}
+}
+@media (max-width:760px) and (max-height:700px){.stage{--split:.48}.card p{font-size:14px}.card ul{display:none}.card h1{font-size:24px}}
+
+.band{padding:clamp(64px,8vw,120px) clamp(20px,5vw,80px)}
+.band.navy{background:var(--navy);color:#fff}.band.white{background:#fff}.band.deep{background:var(--navy2);color:#fff}
+.wrap{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px}
+.head{display:flex;flex-direction:column;gap:14px;max-width:760px}
+.eb{font:13px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--accd)}
+.navy .eb,.deep .eb,.phero .eb{color:var(--accL)}
+.t2{font-size:clamp(32px,3.6vw,46px);line-height:1.08;letter-spacing:-.02em}
+.lead{font-size:18px;line-height:1.6;color:var(--mut)}
+.navy .lead,.deep .lead{color:var(--soft)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
+a.tile{text-decoration:none;color:var(--navy);transition:border-color .15s,transform .15s,box-shadow .15s}
+a.tile:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:0 12px 30px rgba(13,43,78,.1);color:var(--navy)}
+.tile h3{font-size:21px;line-height:1.2}
+.tile p{font-size:15px;line-height:1.55;color:var(--mut)}
+.tile .more{margin-top:auto;padding-top:6px;font-weight:600;font-size:14.5px;color:var(--accd);display:flex;align-items:center;gap:6px}
+.ic{width:48px;height:48px;border-radius:12px;background:var(--tint);display:flex;align-items:center;justify-content:center;flex:none}
+
+.trust{background:var(--navy2);color:#C9D6E5;padding:22px clamp(20px,5vw,80px)}
+.trust .row{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center;justify-content:space-between;font-size:14.5px}
+.trust .row div{display:flex;align-items:center;gap:10px}
+.trust b{color:#fff;font-weight:600}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:20px;border-top:1px solid var(--line);padding-top:32px}
+.navy .stats{border-color:rgba(255,255,255,.14)}
+.stat b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(36px,4vw,48px);font-weight:700;line-height:1.05}
+.stat span{font-size:15px;color:var(--mut)}
+.navy .stat span{color:var(--soft)}
+.stat b em{font-style:normal;color:var(--accL)}
+
+.triad{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.tri{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px;background:rgba(255,255,255,.03)}
+.tri .big{font-family:"Space Grotesk",sans-serif;font-size:56px;font-weight:700;line-height:1;color:var(--accL)}
+.tri h3{font-size:22px}
+.tri ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.tri li{display:flex;gap:12px;align-items:baseline;font-size:16px;color:#E1E9F2}
+.tri li b{font-family:"Space Grotesk",sans-serif;color:#fff;font-size:18px;min-width:22px}
+
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:20px}
+.fs{border-top:3px solid var(--acc);padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.fs .n{font:14px "JetBrains Mono",monospace;color:var(--accd)}
+.navy .fs .n,.deep .fs .n{color:var(--accL)}
+.fs h3{font-size:22px}
+.fs p{font-size:15px;line-height:1.55;color:var(--mut)}
+.navy .fs p,.deep .fs p{color:var(--soft)}
+
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px}
+.vs .tile{padding:32px;gap:16px}
+.vs ul{margin:0;padding:0 0 0 18px;font-size:16px;line-height:1.9}
+.vs .old h3{color:#6B7A8C}.vs .old ul{color:var(--mut)}
+.vs .new{border:2px solid var(--navy)}
+
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:inherit;font-weight:500;font-size:15px;background:#fff;border:1px solid var(--line);color:var(--navy);padding:10px 16px;border-radius:999px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tabpanel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:start}
+.tabpanel h3{font-size:28px;line-height:1.15}
+.tabpanel ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.tabpanel li{display:flex;gap:12px;font-size:16px;line-height:1.5}
+.tabpanel li svg{flex:none;margin-top:3px}
+@media (max-width:760px){.tabpanel{grid-template-columns:1fr}}
+
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px}
+.case{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;color:var(--navy)}
+.case .top{background:var(--navy);color:#fff;padding:24px 28px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.case .top b{font-family:"Space Grotesk",sans-serif;font-size:48px;line-height:1;color:var(--accL)}
+.case .top span{font-size:13.5px;color:var(--soft);text-align:right;max-width:150px}
+.case .body{padding:24px 28px 28px;display:flex;flex-direction:column;gap:12px}
+.case .meta{font:12.5px "JetBrains Mono",monospace;letter-spacing:.05em;color:var(--accd)}
+.case h3{font-size:21px;line-height:1.2}
+.case dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:14.5px;line-height:1.5}
+.case dt{font-weight:600}.case dd{margin:0;color:var(--mut)}
+
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.rail>*{scroll-snap-align:start;flex:0 0 min(380px,86%)}
+.quote{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.quote p{font-size:16.5px;line-height:1.6;color:#E1E9F2}
+.quote .who{margin-top:auto;display:flex;align-items:center;gap:12px}
+.quote .av{width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:"Space Grotesk",sans-serif;flex:none}
+.quote .who b{display:block;color:#fff}.quote .who span{font-size:13.5px;color:#B9C8D8}
+.railnav{display:flex;gap:8px}
+.railnav button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.railnav button:hover{background:rgba(255,255,255,.1)}
+.split{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+
+.indep{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media (max-width:860px){.indep{grid-template-columns:1fr}}
+.sev{display:flex;flex-direction:column;gap:10px}
+.sev div{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:15px}
+.sev i{width:12px;height:12px;border-radius:3px;flex:none}
+.sev b{min-width:72px;font-family:"Space Grotesk",sans-serif}
+</style>
+
+<section class="view" data-view="home" aria-label="Home">
+  <section class="story" id="track" aria-label="How we find hidden damp and leaks">
+    <div class="stage" id="stage">
+      <div class="box" id="box">
+        <img src="img/s-damp.jpg" alt="A white wall below a ceiling corner with yellow-brown damp stains, tide marks, drips and black mould spreading from the corner">
+        <img id="therm" src="img/s-thermal.jpg" alt="The same corner through a thermal camera: a cold purple patch is coldest at one point, with a faint cold line running along the hidden pipe" style="clip-path:inset(0 100% 100% 0)">
+        <img id="fixed" src="img/s-clean.jpg" alt="The same corner after repair, clean and dry" style="opacity:0">
+        <div class="cam" id="cam" aria-hidden="true"><div class="hud"><span>IR · 14.8°C</span><span>●&nbsp;REC</span></div><b></b><div class="scale"></div></div>
+      </div>
+      <div class="box cu" id="cu" aria-hidden="true">
+        <img src="img/s-cu-thermal.jpg" alt="">
+        <svg viewBox="0 0 1920 1080" preserveAspectRatio="none">
+          <defs>
+            <mask id="pm" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080"><path id="pmask" d="M1960 228 L1102 472 L1119 1100" fill="none" stroke="#fff" stroke-width="150" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></mask>
+            <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+          </defs>
+          <g mask="url(#pm)">
+            <path d="M1960 228 L1102 472 L1119 1100" fill="none" stroke="#3B2A1C" stroke-width="88" stroke-linejoin="round" opacity=".7" filter="url(#soft)"/>
+            <path d="M1960 228 L1102 472 L1119 1100" fill="none" stroke="#5A4634" stroke-width="72" stroke-linejoin="round" opacity=".85"/>
+            <path d="M1960 232 L1104 478 L1122 1100" fill="none" stroke="#000" stroke-width="56" stroke-linejoin="round" opacity=".35" filter="url(#soft)"/>
+            <image href="img/s-cu-pipe.png" x="0" y="0" width="1920" height="1080"/>
+          </g>
+          <g id="leak" opacity="0">
+            <path d="M1100 447 l7 10 -8 7 11 10 -6 10" fill="none" stroke="#3A2614" stroke-width="3" stroke-linejoin="round"/><path d="M1100 447 l7 10 -8 7 11 10 -6 10" fill="none" stroke="#fff" stroke-width="1" stroke-opacity=".5" stroke-linejoin="round" transform="translate(1.5 1)"/>
+            <g class="drip"><path d="M1090 516c0 0-9 14-9 21a9 9 0 0 0 18 0c0-7-9-21-9-21z" fill="#7CC8FF" stroke="#fff" stroke-width="2"/></g>
+            <g class="drip d2"><path d="M1076 506c0 0-7 11-7 16a7 7 0 0 0 14 0c0-5-7-16-7-16z" fill="#7CC8FF" stroke="#fff" stroke-width="2"/></g>
+          </g>
+        </svg>
+      </div>
+      <div class="tag rd" id="tWet"><i></i>14.8°C &nbsp;wet</div>
+      <div class="tag rd" id="tDry"><i></i>24.6°C &nbsp;dry</div>
+      <div class="tag" id="tPipe">Concealed CPVC water line</div>
+      <div class="ring" id="tRing"></div>
+      <div class="tag red" id="tSrc"><small>SOURCE FOUND</small>Cracked elbow joint</div>
+      <div class="tag ok" id="tFix"><b>✓</b>Fixed at the source</div>
+      <div class="shade"></div>
+      <div class="mpanel" aria-hidden="true"></div>
+      <div class="pill"><i id="dot"></i><span id="vlabel">WHAT YOU SEE</span></div>
+
+      <div class="card" data-c="1" style="width:min(580px,calc(100% - 32px))">
+        <div class="k">STEP 1 OF 4 · WHAT YOU SEE</div>
+        <h1>Damp walls are a symptom. We find the source.</h1>
+        <p>Yellow tide marks, peeling paint and black mould are what you see. The cause is hidden behind the plaster. Scroll to watch how we trace it, without breaking the wall.</p>
+        <div class="btns" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:4px">
+          <a class="btn" href="#contact">Book an inspection</a>
+          <button class="btn ghost" type="button" data-go="0.40">See how we find it</button>
+        </div>
+      </div>
+      <div class="card" data-c="2">
+        <div class="k">STEP 2 OF 4 · THERMAL SCAN</div>
+        <h2>Our thermal camera sees the water.</h2>
+        <p>Moisture cools the surface of a wall. As the infrared camera passes over, the hidden damp shows up as a cold purple patch, coldest where the water comes in.</p>
+        <div style="display:flex;flex-direction:column;gap:6px;margin-top:4px">
+          <div style="height:12px;border-radius:3px;background:linear-gradient(90deg,#000004,#3B0F70,#8C2981,#DE4968,#FE9F6D,#FCFDBF)"></div>
+          <div style="display:flex;justify-content:space-between;font-size:14px;color:#E1E9F2"><span>Purple = cold and wet</span><span>Yellow = warm and dry</span></div>
+        </div>
+      </div>
+      <div class="card" data-c="3">
+        <div class="k">STEP 3 OF 4 · PINPOINT</div>
+        <h2>The cold trail leads to a cracked CPVC elbow.</h2>
+        <p>Thermal imaging follows the concealed water line inside the wall to the exact joint that is leaking. We confirm it before anything is opened.</p>
+        <ul><li>Moisture mapping with thermal imaging</li><li>Pinless moisture meter readings</li><li>Inspection of plumbing lines, shafts and nearby areas</li></ul>
+      </div>
+      <div class="card" data-c="4">
+        <div class="k">STEP 4 OF 4 · SOLVED</div>
+        <h2>Least cost. Least damage. Long-term fix.</h2>
+        <p>Only the marked spot is opened, not the whole wall. You get a software-generated report with thermal images, the source and the recommended solution.</p>
+        <a class="btn" href="#contact" style="align-self:flex-start">Book an inspection</a>
+      </div>
+
+      <nav class="steps" aria-label="Story steps" id="steps"></nav>
+      <div class="prog" id="prog"></div>
+    </div>
+  </section>
+
+  <div class="trust" aria-label="Affiliations">
+    <div class="row">
+      <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>InterNACHI</b> member</span></div>
+      <div><span>In collaboration with <b>A Buyer's Choice Home Inspections</b>, USA</span></div>
+      <div><span>Alliance with <b>Magicbricks</b></span></div>
+      <div><span>Dampness partner for <b>Dr. Fixit</b> (Pidilite)</span></div>
+      <div><span>Recognised by <b>Startup India</b></span></div>
+    </div>
+  </div>
+
+  <section class="band" aria-labelledby="h-svc">
+    <div class="wrap">
+      <div class="split">
+        <div class="head">
+          <div class="eb">SERVICES</div>
+          <h2 class="t2" id="h-svc">A health and safety checkup for your home, office or project.</h2>
+          <p class="lead">Visual, non-destructive inspections of walls, ceilings, floors, electrical, plumbing, damp, seepage and moisture, with solutions.</p>
+        </div>
+        <a class="btn line" href="#services">All services</a>
+      </div>
+      <div class="grid" id="homeSvc"></div>
+    </div>
+  </section>
+
+  <section class="band navy" aria-labelledby="h-3">
+    <div class="wrap">
+      <div class="head">
+        <div class="eb">HOW WE WORK</div>
+        <h2 class="t2" id="h-3">Three Ts, three Ds, three Ls.</h2>
+        <p class="lead">The framework behind every damp, seepage and leakage job we take on.</p>
+      </div>
+      <div class="triad">
+        <div class="tri"><div class="big">3T</div><h3>What we bring</h3><ol><li><b>T</b>Latest tools</li><li><b>T</b>Advanced technology</li><li><b>T</b>Expert, trained team</li></ol></div>
+        <div class="tri"><div class="big">3D</div><h3>How we approach it</h3><ol><li><b>D</b>Detect the issue</li><li><b>D</b>Describe the source</li><li><b>D</b>Direct the solution</li></ol></div>
+        <div class="tri"><div class="big">3L</div><h3>What you get</h3><ol><li><b>L</b>Least cost</li><li><b>L</b>Least destructive</li><li><b>L</b>Long-term solution</li></ol></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>150<em>+</em></b><span>predefined checkpoints per inspection</span></div>
+        <div class="stat"><b>800<em>+</em></b><span>properties inspected for electrical safety</span></div>
+        <div class="stat"><b>4</b><span>severity levels in every report</span></div>
+        <div class="stat"><b>1 BHK–20 BR</b><span>from apartments to large bungalows</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-why">
+    <div class="wrap">
+      <div class="head">
+        <div class="eb">WHY NON-DESTRUCTIVE</div>
+        <h2 class="t2" id="h-why">Stop breaking walls to go looking.</h2>
+        <p class="lead">If the exact source is not fixed, damp and seepage come back. Conventional repairs guess; we measure.</p>
+      </div>
+      <div class="vs">
+        <div class="tile old"><h3>Conventional approach</h3><ul><li>High cost: tiles and plaster opened in several places</li><li>Destructive: days of dust, debris and re-plastering</li><li>Short-term: the real source can still be missed</li></ul></div>
+        <div class="tile new"><h3>Classic Solution approach</h3><ul><li>Least cost: one targeted repair at the source</li><li>Least destructive: thermal imaging finds it first</li><li>Long-term: the cause is fixed, so it doesn't recur</li></ul></div>
+      </div>
+      <div class="flow">
+        <div class="fs"><div class="n">01</div><h3>Moisture mapping</h3><p>Thermal imaging of the affected walls, floors and ceilings.</p></div>
+        <div class="fs"><div class="n">02</div><h3>System check</h3><p>Inspection of related plumbing systems, shafts and surrounding areas.</p></div>
+        <div class="fs"><div class="n">03</div><h3>Exact source</h3><p>We identify the reason and the exact source of damp, seepage or leakage.</p></div>
+        <div class="fs"><div class="n">04</div><h3>Solution</h3><p>Clear recommendations in a report with images and readings.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band white" aria-labelledby="h-who">
+    <div class="wrap">
+      <div class="head">
+        <div class="eb">WHO IT HELPS</div>
+        <h2 class="t2" id="h-who">A win-win for everyone in the deal.</h2>
+      </div>
+      <div class="tabs" role="tablist" id="stTabs" aria-label="Stakeholders"></div>
+      <div class="tabpanel" role="tabpanel" id="stPanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-cases">
+    <div class="wrap">
+      <div class="split">
+        <div class="head"><div class="eb">CASE STUDIES</div><h2 class="t2" id="h-cases">Real problems, measured results.</h2></div>
+        <a class="btn line" href="#cases">All case studies</a>
+      </div>
+      <div class="cases" id="homeCases"></div>
+    </div>
+  </section>
+
+  <section class="band navy" aria-labelledby="h-rev">
+    <div class="wrap">
+      <div class="split">
+        <div class="head"><div class="eb">CLIENT STORIES</div><h2 class="t2" id="h-rev">Buyers, investors and companies across India.</h2></div>
+        <div class="railnav"><button type="button" data-rail="-1" aria-label="Previous review"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button type="button" data-rail="1" aria-label="Next review"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
+      </div>
+      <div class="rail" id="rail" tabindex="0" aria-label="Client reviews"></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="h-ind">
+    <div class="wrap">
+      <div class="indep">
+        <div class="head">
+          <div class="eb">INDEPENDENT BY DESIGN</div>
+          <h2 class="t2" id="h-ind">We inspect. We don't sell repairs.</h2>
+          <p class="lead">Under the InterNACHI Code of Ethics our inspectors act as independent third-party assessors. We don't sell repair work or waterproofing chemicals, so our reports stay objective.</p>
+          <p class="lead">Every finding is rated by severity, with photo proof, in a structured PDF report.</p>
+          <div><a class="btn line" href="#about">About our standards</a></div>
+        </div>
+        <div class="sev" aria-label="Report severity levels">
+          <div><i style="background:#FF4D2E"></i><b>Critical</b><span>Fix before anything else</span></div>
+          <div><i style="background:#F5780A"></i><b>High</b><span>Fix soon to avoid damage</span></div>
+          <div><i style="background:#FFCD28"></i><b>Medium</b><span>Plan into maintenance</span></div>
+          <div><i style="background:#2E9E5B"></i><b>Low</b><span>Monitor and note</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ PAGE HERO (shared) ============ -->
+<style>
+.phero{background:var(--navy);color:#fff;padding:clamp(48px,7vw,96px) clamp(20px,5vw,80px) clamp(48px,6vw,80px);position:relative;overflow:hidden}
+.phero::after{content:"";position:absolute;right:-10%;top:-30%;width:60%;height:160%;background:radial-gradient(closest-side,rgba(140,10,140,.35),rgba(215,45,60,.18) 45%,rgba(245,120,10,0) 75%);pointer-events:none}
+.phero .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:end;position:relative;z-index:1}
+.phero h1{font-size:clamp(36px,4.6vw,60px);line-height:1.04;letter-spacing:-.02em;font-weight:700}
+.phero .lead{color:var(--soft);font-size:18px;max-width:640px}
+.phero .l{display:flex;flex-direction:column;gap:18px}
+.crumb{font-size:14px;color:#B9C8D8}.crumb a{color:#B9C8D8;text-decoration:none}.crumb a:hover{color:#fff}
+.facts{background:rgba(6,18,34,.55);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px;backdrop-filter:blur(4px)}
+.facts div{display:flex;gap:12px;font-size:15px;color:#E1E9F2;line-height:1.45}
+.facts svg{flex:none;margin-top:2px}
+@media (max-width:860px){.phero .in{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:15px}
+.navy .chips span{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#fff}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.list li{display:flex;gap:10px;font-size:15.5px;line-height:1.5}
+.list li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--acc);margin-top:8px}
+.ctaband{background:var(--acc);color:#fff;padding:clamp(40px,5vw,64px) clamp(20px,5vw,80px)}
+.ctaband .in{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.ctaband h2{font-size:clamp(26px,3vw,38px);line-height:1.1;max-width:640px}
+.ctaband .btn{background:var(--navy);color:#fff}.ctaband .btn:hover{background:#003A6E;color:#fff}
+.ctaband .btn.wa{background:#fff;color:var(--navy)}
+.pkg{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.pkg h3{font-size:22px}
+.pkg h4{font:12.5px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--accd);font-weight:500}
+.cmp{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:#222;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .h{position:absolute;top:0;bottom:0;width:3px;background:#fff;box-shadow:0 0 14px rgba(255,255,255,.7);left:50%;margin-left:-1px;pointer-events:none}
+.cmp .h::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6' fill='none' stroke='%23002C54' stroke-width='2'/%3E%3C/svg%3E") center no-repeat}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .tg{position:absolute;bottom:14px;background:rgba(6,18,34,.85);color:#fff;font:12.5px "JetBrains Mono",monospace;padding:7px 11px;border-radius:999px;letter-spacing:.04em}
+</style>
+
+<section class="view" data-view="services" hidden>
+  <div class="phero"><div class="in"><div class="l">
+    <div class="crumb"><a href="#home">Home</a> / Services</div>
+    <div class="eb">SERVICES</div>
+    <h1>Every inspection a property needs, under one roof.</h1>
+    <p class="lead">From a 1 BHK apartment to a factory or solar plant: thermal imaging, electrical safety, construction quality, energy audits and ground penetrating radar.</p>
+  </div>
+  <div class="facts">
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>New, existing, old and heritage properties</div>
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Homes, offices, retail, schools, malls, warehouses, factories, banks</div>
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Software-generated reports with photo proof</div>
+  </div></div></div>
+  <section class="band"><div class="wrap" id="svcAll"></div></section>
+</section>
+
+<section class="view" data-view="service" hidden id="svcView"></section>
+
+<!-- ============ ABOUT ============ -->
+<section class="view" data-view="about" hidden>
+  <div class="phero"><div class="in"><div class="l">
+    <div class="crumb"><a href="#home">Home</a> / About</div>
+    <div class="eb">ABOUT CLASSIC SOLUTION</div>
+    <h1>Making home inspection standard practice across India.</h1>
+    <p class="lead">Classic Solution is a professional home and property inspection company, operating through Classic Solution Services LLP from Rajkot, Gujarat.</p>
+  </div>
+  <div class="facts">
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Master franchise with A Buyer's Choice Home Inspections (ABCHI), USA</div>
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>InterNACHI member, following its Standards of Practice</div>
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Inspectors trained by certified trainers under USA frameworks</div>
+  </div></div></div>
+
+  <section class="band"><div class="wrap">
+    <div class="cols" style="align-items:start">
+      <div class="head"><div class="eb">THE PROBLEM</div><h2 class="t2">Property is a big investment. Defects hide well.</h2></div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <p class="lead">Indian property deals are among the largest investments people make, yet homes often hide dampness, electrical hot spots or hollow tile backings.</p>
+        <p class="lead">Our inspections add transparency between developers, buyers and lenders, with standardised checklists of over 150 predefined checkpoints covering walls, ceilings, switchboards and plumbing traps, and defect tracking software that produces PDF reports with visual proof and severity levels.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="band navy"><div class="wrap">
+    <div class="head"><div class="eb">VISION</div><h2 class="t2">India's most trusted, most technologically advanced inspection firm.</h2>
+    <p class="lead">To give homeowners, businesses, builders, architects, banks, insurers and real estate professionals the information they need to decide with confidence, through a nationwide network of certified inspectors delivering transparent, accurate and unbiased reports.</p></div>
+    <div class="grid" id="goals"></div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="head"><div class="eb">OUR TOOLKIT</div><h2 class="t2">Technology we use and invest in.</h2></div>
+    <div class="chips"><span>Thermal imaging</span><span>FLIR infrared thermography</span><span>Pinless moisture mapping</span><span>Ground penetrating radar</span><span>Drones</span><span>Sewer inspection cameras</span><span>Power quality analysers</span><span>Digital reporting</span><span>AI-powered inspection</span><span>Predictive analytics</span></div>
+  </div></section>
+
+  <section class="band white" id="internachi"><div class="wrap">
+    <div class="head"><div class="eb">INTERNACHI STANDARDS</div><h2 class="t2">Held to an international standard.</h2>
+    <p class="lead">InterNACHI is the leading non-profit association of property inspectors worldwide. All Classic Solution inspectors undergo certified technical training and follow its Code of Ethics and Standards of Practice. Our checklists are updated every year to reflect global guidelines, adapted to Indian building styles.</p></div>
+    <div class="grid">
+      <div class="tile"><div class="ic">${I.list}</div><h3>Standardised diagnostics</h3><p>Walls, ceiling finishes, electrical breakers, plumbing traps and insulation, checked the same way every time.</p></div>
+      <div class="tile"><div class="ic">${I.cap}</div><h3>Continuous engineer testing</h3><p>Inspectors pass regular online exams covering electrical calculations and seepage routes.</p></div>
+      <div class="tile"><div class="ic">${I.shield}</div><h3>No repair pitching</h3><p>We offer no repair contractors and sell no chemicals, so there is no conflict of interest.</p></div>
+      <div class="tile"><div class="ic">${I.doc}</div><h3>Structured PDF reports</h3><p>Severity rated Critical, High, Medium or Low, ready for developer rectification.</p></div>
+    </div>
+  </div></section>
+  <div class="ctaband"><div class="in"><h2>Want to know the health of your home?</h2><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#contact">Book an inspection</a></div></div></div>
+</section>
+
+<!-- ============ RERA ============ -->
+<style>
+.acc{display:flex;flex-direction:column;gap:12px}
+.acc details{background:#fff;border:1px solid var(--line);border-radius:14px}
+.acc summary{list-style:none;cursor:pointer;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:19px;min-height:44px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";font-size:26px;color:var(--accd);line-height:1}
+.acc details[open] summary::after{content:"–"}
+.acc .b{padding:0 24px 22px;color:var(--mut);font-size:16px;line-height:1.6}
+.note{font-size:13.5px;color:var(--mut);border-left:3px solid var(--line);padding-left:12px}
+.navy .note{color:#B9C8D8;border-color:rgba(255,255,255,.2)}
+</style>
+<section class="view" data-view="rera" hidden>
+  <div class="phero"><div class="in"><div class="l">
+    <div class="crumb"><a href="#home">Home</a> / RERA guide</div>
+    <div class="eb">RERA UPDATES</div>
+    <h1>Your 5-year defect warranty needs evidence. We provide it.</h1>
+    <p class="lead">The Real Estate (Regulation and Development) Act, 2016 protects homebuyers, but hidden dampness, electrical hazards and micro-cracks need specialist tools to prove.</p>
+  </div>
+  <div class="facts">
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Act in force from 1 May 2016; all sections from 1 May 2017</div>
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Applies to projects over 500 m² or with more than 8 apartments</div>
+    <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF8AA6" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>State regulators with fast-track dispute resolution</div>
+  </div></div></div>
+
+  <section class="band"><div class="wrap">
+    <div class="head"><div class="eb">KEY PROVISIONS</div><h2 class="t2">What RERA means for buyers and developers.</h2></div>
+    <div class="acc" id="reraAcc"></div>
+    <p class="note">Summary for general information only, not legal advice. Check details against the Act and your state's RERA rules.</p>
+  </div></section>
+
+  <section class="band white"><div class="wrap">
+    <div class="head"><div class="eb">DEFECT CATEGORIES</div><h2 class="t2">Three kinds of defect developers must fix.</h2></div>
+    <div class="grid">
+      <div class="tile"><div class="ic">${I.build}</div><h3>Structural defects</h3><p>Foundation cracks, slab bending, dampness weakening beams.</p></div>
+      <div class="tile"><div class="ic">${I.tile}</div><h3>Workmanship faults</h3><p>Poor plastering, incorrect tiling, leaking fixtures.</p></div>
+      <div class="tile"><div class="ic">${I.bolt}</div><h3>Service quality problems</h3><p>Faulty electrical systems or distribution panels, poor ventilation.</p></div>
+    </div>
+  </div></section>
+
+  <section class="band navy"><div class="wrap">
+    <div class="head"><div class="eb">HOW AN INSPECTION HELPS</div><h2 class="t2">Inspect before handover. Document. Claim free repairs.</h2></div>
+    <div class="flow">
+      <div class="fs"><div class="n">01</div><h3>Thermal images</h3><p>Hidden damp and seepage made visible and recorded.</p></div>
+      <div class="fs"><div class="n">02</div><h3>Electrical hotspots</h3><p>Overheating panels and wiring faults checked with infrared.</p></div>
+      <div class="fs"><div class="n">03</div><h3>Leak sources</h3><p>Plumbing leak sources identified, not just symptoms.</p></div>
+      <div class="fs"><div class="n">04</div><h3>Formal report</h3><p>A report for your developer, or for a RERA authority if needed.</p></div>
+    </div>
+    <div class="tile" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14);color:#fff">
+      <div class="eb">STATE UPDATE · MAHARERA</div>
+      <p style="color:var(--soft)">Maharashtra implemented RERA on 8 March 2017. A proposed framework would require developers to submit bi-yearly quality assurance reports, published on the MahaRERA portal, with certified engineers and architects monitoring quality.</p>
+    </div>
+  </div></section>
+  <div class="ctaband"><div class="in"><h2>Getting possession soon? Book a pre-handover audit.</h2><a class="btn" href="#contact">Book an inspection</a></div></div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section class="view" data-view="cases" hidden>
+  <div class="phero"><div class="in"><div class="l">
+    <div class="crumb"><a href="#home">Home</a> / Case studies</div>
+    <div class="eb">CASE STUDIES</div>
+    <h1>What we found, and what it saved.</h1>
+    <p class="lead">Three jobs, three kinds of property: a high-rise apartment, a luxury villa and a commercial IT park.</p>
+  </div></div></div>
+  <section class="band"><div class="wrap"><div class="cases" id="allCases"></div></div></section>
+  <div class="ctaband"><div class="in"><h2>Have a problem that keeps coming back?</h2><a class="btn" href="#contact">Talk to an inspector</a></div></div>
+</section>
+
+<!-- ============ INSIGHTS ============ -->
+<style>
+.post{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.post .meta{font:12.5px "JetBrains Mono",monospace;letter-spacing:.05em;color:var(--accd)}
+.post h3{font-size:21px;line-height:1.25}
+.post p{font-size:15px;color:var(--mut);line-height:1.6}
+.post .by{margin-top:auto;font-size:13.5px;color:var(--mut);padding-top:8px;border-top:1px solid var(--line)}
+</style>
+<section class="view" data-view="insights" hidden>
+  <div class="phero"><div class="in"><div class="l">
+    <div class="crumb"><a href="#home">Home</a> / Insights</div>
+    <div class="eb">INSIGHTS &amp; NEWS</div>
+    <h1>Notes from the field.</h1>
+    <p class="lead">Guides on buying, building safety and leak detection, plus company news.</p>
+  </div></div></div>
+  <section class="band"><div class="wrap">
+    <div class="head"><div class="eb">BLOG</div><h2 class="t2">From our inspectors.</h2></div>
+    <div class="grid" id="posts"></div>
+  </div></section>
+  <section class="band white"><div class="wrap">
+    <div class="head"><div class="eb">NEWS</div><h2 class="t2">Partnerships and milestones.</h2></div>
+    <div class="grid" id="news"></div>
+  </div></section>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:16px}
+.gi{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.gi .art{aspect-ratio:4/3;position:relative;display:flex;align-items:center;justify-content:center}
+.gi .art svg{position:relative;z-index:1;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+.gi .art .tag{position:absolute;top:12px;left:12px;background:rgba(6,18,34,.8);color:#fff;font:11.5px "JetBrains Mono",monospace;padding:5px 9px;border-radius:999px;letter-spacing:.05em;z-index:1}
+.gi .art .tmp{position:absolute;bottom:10px;right:12px;color:#fff;font:12px "JetBrains Mono",monospace;z-index:1;text-shadow:0 1px 3px #000}
+.gi p{padding:14px 16px;font-size:14.5px;font-weight:600;line-height:1.35}
+.gi[hidden]{display:none}
+</style>
+<section class="view" data-view="gallery" hidden>
+  <div class="phero"><div class="in"><div class="l">
+    <div class="crumb"><a href="#home">Home</a> / Gallery</div>
+    <div class="eb">GALLERY</div>
+    <h1>Through the thermal lens.</h1>
+    <p class="lead">Thermal scans, electrical hotspots, moisture intrusion and property checks from our inspections.</p>
+  </div></div></div>
+  <section class="band"><div class="wrap" style="gap:28px">
+    <div class="tabs" id="galTabs" role="group" aria-label="Filter gallery"></div>
+    <div class="gal" id="gal"></div>
+    <p class="note">Tiles without photos are illustrations; add your own inspection photos in their place.</p>
+  </div></section>
+</section>
+
+<!-- ============ REVIEWS & CLIENTS ============ -->
+<section class="view" data-view="reviews" hidden>
+  <div class="phero"><div class="in"><div class="l">
+    <div class="crumb"><a href="#home">Home</a> / Reviews &amp; clients</div>
+    <div class="eb">REVIEWS &amp; CLIENTS</div>
+    <h1>Trusted from Kolkata to Hyderabad.</h1>
+    <p class="lead">Home buyers, investors, developers, banks and corporates rely on our reports.</p>
+  </div></div></div>
+  <section class="band navy"><div class="wrap"><div class="grid" id="allRev"></div></div></section>
+  <section class="band"><div class="wrap">
+    <div class="head"><div class="eb">WHO WE WORK WITH</div><h2 class="t2">Our clients.</h2></div>
+    <div class="grid">
+      <div class="tile"><div class="ic">${I.home}</div><h3>Individual home buyers</h3><p>Pre-purchase and pre-handover inspections.</p></div>
+      <div class="tile"><div class="ic">${I.crane}</div><h3>Real estate developers</h3><p>Construction finishing and quality audits.</p></div>
+      <div class="tile"><div class="ic">${I.bank}</div><h3>Banks and NBFCs</h3><p>Independent condition and performance checks.</p></div>
+      <div class="tile"><div class="ic">${I.hand}</div><h3>Real estate agents</h3><p>Reports that build buyer confidence.</p></div>
+      <div class="tile"><div class="ic">${I.globe}</div><h3>NRI investors</h3><p>Remote property care and periodic reporting.</p></div>
+      <div class="tile"><div class="ic">${I.office}</div><h3>Corporate and commercial</h3><p>Offices, retail, warehouses and campuses.</p></div>
+    </div>
+  </div></section>
+  <section class="band white"><div class="wrap">
+    <div class="head"><div class="eb">PARTNERS</div><h2 class="t2">Working alongside industry leaders.</h2></div>
+    <div class="cols">
+      <div class="tile"><h3>Magicbricks</h3><p>A strategic alliance lets buyers on the property portal add visual inspections, get third-party structural and moisture scan reports, and use inspection data when estimating property value.</p></div>
+      <div class="tile"><h3>Pidilite · Dr. Fixit</h3><p>Our engineers carry out thermal imaging dampness assessments to locate leaks; Dr. Fixit certified applicators carry out the repairs.</p></div>
+    </div>
+  </div></section>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:start}
+@media (max-width:900px){.ct{grid-template-columns:1fr}}
+.cinfo{display:flex;flex-direction:column;gap:14px}
+.ci{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:18px 20px}
+.ci .ic{background:rgba(211,17,69,.2)}
+.ci b{display:block;font-size:13px;font-family:"JetBrains Mono",monospace;letter-spacing:.06em;color:var(--accL);font-weight:500;margin-bottom:4px}
+.ci a,.ci span{color:#fff;text-decoration:none;font-size:16.5px;line-height:1.5}
+.ci a:hover{color:var(--accL)}
+form.f{background:#fff;color:var(--navy);border-radius:18px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:16px;box-shadow:0 20px 50px rgba(6,18,34,.25)}
+.f h3{font-size:24px}
+.f .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px}
+.f label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{font:inherit;font-size:16px;font-weight:400;padding:12px;border:1px solid #B9C6D3;border-radius:8px;min-height:48px;background:#fff;color:var(--navy);width:100%}
+.f textarea{min-height:110px;resize:vertical}
+.f .err{color:#B3261E;font-size:13.5px;font-weight:500;display:none}
+.f .bad input{border-color:#B3261E}.f .bad .err{display:block}
+.done{background:#fff;color:var(--navy);border-radius:18px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.done h3{font-size:26px}
+.wa-btn{background:#25D366;color:#063;}
+.wa-btn:hover{background:#3ee07c;color:#063}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:15.5px;color:#E1E9F2}
+</style>
+<section class="view" data-view="contact" hidden>
+  <section class="band navy" style="padding-top:clamp(48px,6vw,88px)"><div class="wrap">
+    <div class="ct">
+      <div style="display:flex;flex-direction:column;gap:22px">
+        <div class="crumb"><a href="#home">Home</a> / Contact</div>
+        <div class="eb">BOOK AN INSPECTION</div>
+        <h1 class="t2" style="font-size:clamp(36px,4.4vw,56px)">See your property the way our camera does.</h1>
+        <p class="lead">Leave your details and we'll call to confirm a visit. We reply to email within 24 hours.</p>
+        <div class="cinfo">
+          <div class="ci"><div class="ic">${I.phoneG}</div><div><b>NATIONAL HELPLINE · CALL OR WHATSAPP</b><a href="tel:+917600078862">+91 76000 78862</a></div></div>
+          <div class="ci"><div class="ic">${I.phoneG}</div><div><b>OFFICE</b><a href="tel:+912812990030">0281 299 0030</a></div></div>
+          <div class="ci"><div class="ic">${I.mailG}</div><div><b>EMAIL</b><a href="mailto:classicsolution931@gmail.com">classicsolution931@gmail.com</a></div></div>
+          <div class="ci"><div class="ic">${I.pinG}</div><div><b>CORPORATE OFFICE</b><span>Raj Palace, Hari Nagar, Rajkot, Gujarat 360005, India</span><br><a href="https://www.google.com/maps/search/?api=1&query=Raj+Palace+Hari+Nagar+Rajkot+Gujarat+360005" style="font-size:14.5px;color:var(--accL)">Open in Google Maps →</a></div></div>
+          <div class="ci"><div class="ic">${I.clockG}</div><div><b>HOURS</b><div class="hours"><span>Mon–Sat</span><span>9:30 AM – 7:30 PM</span><span>Sunday</span><span>Closed</span></div></div></div>
+        </div>
+      </div>
+      <div id="formWrap">
+        <form class="f" id="bookForm" novalidate>
+          <h3>Request a site inspection</h3>
+          <div class="two">
+            <label id="l-name">Full name<input id="fName" name="name" autocomplete="name" required><span class="err">Please enter your name</span></label>
+            <label id="l-phone">Phone number<input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err">Please enter a valid phone number</span></label>
+          </div>
+          <label>Email address<input id="fEmail" name="email" type="email" autocomplete="email"></label>
+          <div class="two">
+            <label>Required service<select id="fService" name="service"></select></label>
+            <label>City or locality<input id="fCity" name="city" autocomplete="address-level2"></label>
+          </div>
+          <label>What are you seeing? (optional)<textarea id="fMsg" name="message" placeholder="e.g. damp patch on bedroom wall next to the bathroom"></textarea></label>
+          <button class="btn" type="submit" style="min-height:52px;font-size:16px">Submit booking request</button>
+          <p style="font-size:13px;color:var(--mut)">Prefer to chat? <a href="https://wa.me/917600078862?text=Hi%2C%20I%20would%20like%20to%20book%20a%20home%20inspection%20with%20Classic%20Solution." style="color:var(--accd);font-weight:600">Message us on WhatsApp</a></p>
+        </form>
+      </div>
+    </div>
+  </div></section>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<style>
+.ft{background:var(--navy2);color:#B9C8D8;padding:64px clamp(20px,5vw,80px) 28px;font-size:14.5px}
+.ft .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:36px}
+@media (max-width:860px){.ft .in{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.ft .in{grid-template-columns:1fr}}
+.ft h4{font:12.5px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--accL);font-weight:500;margin-bottom:14px}
+.ft a{color:#D3DEEA;text-decoration:none;display:block;padding:5px 0}
+.ft a:hover{color:#fff}
+.ft .bot{max-width:1200px;margin:40px auto 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.25);transition:transform .15s,opacity .2s}
+.fab:hover{transform:scale(1.06)}
+</style>
+<footer class="ft">
+  <div class="in">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <a class="logo" href="#home" style="padding:0"><img src="img/logo-light.png" alt="" width="56" height="50"><span><b>Classic Solution</b><small>Home &amp; property inspection</small></span></a>
+      <p>Health and safety checkup of homes and offices, along with solutions. Visual, non-destructive inspections across India.</p>
+      <p>Raj Palace, Hari Nagar, Rajkot, Gujarat 360005<br>+91 76000 78862 · 0281 299 0030<br>classicsolution931@gmail.com</p>
+    </div>
+    <div><h4>INSPECTIONS</h4><div id="ftA"></div></div>
+    <div><h4>ENERGY &amp; NDT</h4><div id="ftB"></div></div>
+    <div><h4>COMPANY</h4><a href="#about">About us</a><a href="#about-internachi" data-jump="internachi">InterNACHI standards</a><a href="#rera">RERA guide</a><a href="#cases">Case studies</a><a href="#insights">Insights &amp; news</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews &amp; clients</a><a href="#contact">Contact</a></div>
+  </div>
+  <div class="bot"><span>© <span id="yr"></span> Classic Solution Services LLP · Rajkot, Gujarat</span><span>Thermal imaging · Moisture mapping · Electrical safety · Energy audits · GPR</span></div>
+</footer>
+<a class="fab" href="https://wa.me/917600078862?text=Hi%2C%20I%20would%20like%20to%20book%20a%20home%20inspection%20with%20Classic%20Solution." aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg></a>
+
+<script>
+{
+/* ---------- icons ---------- */
+const sv=(d,c='#002C54',s=26)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const P={
+ home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>',
+ drop:'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>',
+ bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
+ crane:'<path d="M4 21V4l14 3"/><path d="M4 7h14v3"/><path d="M18 10v4"/><rect x="15.5" y="14" width="5" height="4" rx=".5"/><path d="M2 21h8"/>',
+ users:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/>',
+ fan:'<circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 4-7 2 0 2 3 0 5M14 12c4 0 7 1 7 4 0 2-3 2-5 0M12 14c0 4-1 7-4 7-2 0-2-3 0-5M10 12c-4 0-7-1-7-4 0-2 3-2 5 0"/>',
+ sun:'<rect x="3" y="11" width="18" height="9" rx="1"/><path d="M3 15.5h18M9 11v9M15 11v9"/><circle cx="12" cy="5" r="2"/><path d="M12 1.5v.5M7.5 5H7M17 5h-.5"/>',
+ gauge:'<path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><path d="M7 14h.01M12 10h.01M17 14h.01"/>',
+ radar:'<path d="M2 18h20"/><path d="M6 18c0-6 12-6 12 0"/><path d="M9 18c0-2.5 6-2.5 6 0"/><path d="M12 4v6"/><path d="M9 6l3-2 3 2"/>',
+ list:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v2h6V3"/><path d="M9 11h6M9 15h6"/>',
+ cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/>',
+ shield:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
+ doc:'<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 17h4"/>',
+ build:'<rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>',
+ tile:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"/>',
+ bank:'<path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/>',
+ hand:'<path d="M7 11l3-3 4 1 3-2 4 4-5 5H9l-4-4z"/><path d="M3 13l3 3"/>',
+ office:'<rect x="4" y="3" width="10" height="18"/><path d="M14 9h6v12h-6"/><path d="M7 7h1M10 7h1M7 11h1M10 11h1M7 15h1M10 15h1"/>',
+ check:'<path d="M5 12l5 5 9-10"/>',
+ arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+ phone:'<path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
+ mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+ pin:'<path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'
+};
+const I={};for(const k in P)I[k]=sv(P[k]);
+for(const k of ['phone','mail','pin','clock'])I[k+'G']=sv(P[k],'#FF8AA6',22);
+// fill ${I.x} placeholders written in static HTML
+document.querySelectorAll('main .ic, .ci .ic').forEach(el=>{const m=el.innerHTML.match(/\$\{I\.(\w+)\}/);if(m&&I[m[1]])el.innerHTML=I[m[1]];});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ck=sv(P.check,'#D31145',18), ckG=sv(P.check,'#FF8AA6',18);
+const li=a=>`<ul class="list">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+
+/* ---------- services data ---------- */
+const S=[
+{id:'home-inspection',g:'Inspections',ic:'home',name:'Complete home & property inspection',short:'Home inspection',blurb:'A point-by-point visual, non-destructive check of structure, systems and finishes.',
+ lead:'A thorough point-by-point visual and non-destructive quality checkup of your property. We operate the normal controls of each system, report the condition of every component, and photograph the issues that matter.',
+ facts:['150+ predefined checkpoints','Software-generated report with photos','New, existing, old and heritage properties'],
+ blocks:[
+  {t:'cols',eb:'WHAT WE COVER',h:'Every room. Every system.',items:[
+    {h:'Areas inspected',l:['Bedrooms, bathrooms, living and dining areas','Kitchens, balconies, lofts and alleys','Servants\' quarters and lobby area','Attached structures','Exterior stairs, ramps, walkways, railings and driveways']},
+    {h:'Systems and components',l:['Walls, ceilings, floors, doors and windows','Plumbing and water supply','Electrical','Stair steps and railings','Cabinets and countertops','Installed appliances, exhaust and air conditioning']}]},
+  {t:'flow',dark:1,eb:'HOW EACH ITEM IS REPORTED',h:'Four parameters on every component.',items:[['Material types','What it is made of and whether it suits its use.'],['Installation & finishing','How well it was fitted and finished.'],['Operation & function','Whether it works as it should.'],['General safety','Anything that could cause harm.']]},
+  {t:'chips',eb:'PROPERTY TYPES',h:'Homes to shopping malls.',items:['Homes','Bungalows','Residential projects','Offices','Retail','Schools','Banks','Warehouses','Shopping malls','Factories','Bus stands','Buildings']}
+ ]},
+{id:'moisture',g:'Inspections',ic:'drop',name:'Moisture, damp, leakage & seepage inspection',short:'Damp & seepage',blurb:'Thermal imaging finds the exact source of hidden damp and leaks, with solutions.',
+ lead:'Moisture is the silent killer of buildings and the main cause of their deterioration. Almost every property in India, new or old, suffers from it. If the exact source isn\'t fixed, it comes back. We find it without breaking walls.',
+ facts:['FLIR infrared thermography','Pinless moisture mapping','Homes, hotels, hospitals, malls and factories'],
+ blocks:[
+  {t:'compare'},
+  {t:'cols',eb:'SIGNS AND CAUSES',h:'What you see, and what\'s really happening.',items:[
+    {h:'Common symptoms',l:['Visible leaks and water leakage','Peeling or popping paint and wallpaper','Dark patches on walls or ceilings','Mould growth and rust','Termites and woodwork deterioration','Collapsed false ceiling']},
+    {h:'Hidden causes',l:['Concealed plumbing lines','Moisture traps behind walls, tiles and ceilings','Seepage paths invisible to the naked eye']},
+    {h:'Why it matters',l:['Damages finishes, woodwork and structure','Linked to respiratory issues, allergies, asthma and skin problems (sick building syndrome)','Cosmetic fixes recur if the source remains']}]},
+  {t:'flow',dark:1,eb:'ONE-STOP SOLUTION',h:'From damp patch to the exact source.',items:[['Moisture mapping','Thermal imaging maps temperature differences across walls and floors.'],['System check','Related plumbing systems, shafts and surrounding areas are inspected.'],['Exact source','We identify the reason and exact source of the problem.'],['Solution','Recommendations that are least cost, least destructive and long-term.']]},
+  {t:'chips',eb:'WHO WE SERVE',h:'From a 1 BHK to a 5-star hotel.',items:['1 BHK apartments','20-bedroom bungalows','Developer projects','Offices','Hospitals','Malls','Warehouses','Factories','5-star hotels','High-profile private properties']}
+ ]},
+{id:'electrical',g:'Inspections',ic:'bolt',name:'Electrical inspection',short:'Electrical safety',blurb:'Safety checks of wiring, earthing, load distribution and panels with infrared.',
+ lead:'Many electrical faults can\'t be seen: undersized wires, overloaded phases and loose terminals that slowly overheat. Our inspection puts electrical safety first and uses thermal imaging to find hot spots before they become fires.',
+ facts:['800+ properties inspected','Thermal imaging of distribution boards','Need-based DB / MCB load charting'],
+ blocks:[
+  {t:'cols',eb:'WARNING SIGNS',h:'When your wiring is trying to tell you something.',items:[
+    {h:'Warning signs',l:['Flickering or blinking lights','Shocks, even a mild tingle','Sparks or burning smells','Frequently blown fuses','MCB that trips often or sparks','Discoloured switch plates or outlet covers']},
+    {h:'Common causes',l:['Undersized wire gauge','Overheating wires and components','Unbalanced or overloaded phases','Poorly positioned switch or socket boards']},
+    {h:'Faults we have documented',l:['Double-phase supply to a single-phase switchboard','Bare wire for switch-to-switch parallel connections','Switch or socket board next to a sink']}]},
+  {t:'cards',dark:1,eb:'SCOPE',h:'What the inspection covers.',items:[['General condition','Power and UPS sockets, switchboards, DB accessories and lights.'],['Wiring','Faulty, loose, old or undersized wire that could leak current or short.'],['Earthing','The earthing system and its continuity.'],['Three-phase load','Load distribution, meter and sub-meter faults.'],['Electrical & fire safety','Hazards around high-risk areas like the meter room and DB.'],['DB charting','Load on each MCB, charted as a value-added service.']]},
+  {t:'chips',eb:'WHEN TO BOOK',h:'Good times to get checked.',items:['Buying a property','Sudden or recurring problems','Before renovation or upgrades','Older homes','After DIY electrical work','No inspection at purchase','After storms or calamities','When an insurer requires it']}
+ ]},
+{id:'construction',g:'Inspections',ic:'crane',name:'Construction finishing inspection',short:'Construction finishing',blurb:'Third-party quality audits for real estate developers before handover.',
+ lead:'For real estate developers and promoters: we act as your eyes and ears on finishing quality across every apartment, so you can control contractor quality without being on site for every detail.',
+ facts:['Function-wise or apartment-wise reports','Confidential to the people you designate','Supports RERA defect liability assurance'],
+ blocks:[
+  {t:'chips',eb:'WHAT WE CHECK',h:'Every finishing trade.',items:['Civil work','Flooring','Woodwork','Windows','Plumbing','Electrical','Other finishing elements as needed']},
+  {t:'flow',dark:1,eb:'PROCESS',h:'Two or three phases, tailored to you.',items:[['Inspect','Before finishing starts, or during finishing before handover.'],['Report','Reports go to the responsible contractors or departments.'],['Rectify','You set the correction parameters; contractors fix issues.'],['Verify','We return, verify the fixes and issue a status report.']]},
+  {t:'cards',eb:'BENEFITS',h:'Why developers use us.',items:[['Third-party audit','Independent quality control over contractors.'],['Catch it early','Saves money and effort before problems spread.'],['RERA assurance','Confidence on the 5-year defect liability.'],['Fewer complaints','Peace of mind for you and your buyers.'],['Brand credibility','Quality that adds to your reputation.'],['Confidential','Findings shared only with people you designate.']]}
+ ]},
+{id:'nri',g:'Property care',ic:'globe',name:'Complete property care for NRIs',short:'NRI property care',blurb:'Your local technical representative for property in India, with regular reports.',
+ lead:'Living abroad? Our engineers act as your local technical representative, inspecting and managing your property in India, whether it is under construction, ready to move in, rented out or vacant, and keeping you updated with reports, photos and videos.',
+ facts:['Periodic progress reports with photos and videos','Periodic MIS updates','One platform for inspection and management'],
+ blocks:[{t:'pkgs',eb:'FOUR WAYS WE HELP',h:'Pick what your property needs.',items:[
+  ['Ongoing construction supervision',['Periodic site visits and progress reports','Supplementary photos and videos','Coordination with developers on rectification','Periodic MIS updates'],['Interior decorator and vendor referrals','Property finance','Legal and documentation help']],
+  ['Ready to move-in properties',['Pre-handover inspection','Coordination with seller or developer for fixes','Post-rectification verification','Periodic MIS updates'],['Legal and documentation','Finance','Handover: keys, access cards and documents']],
+  ['Tenant management',['Pre-listing and pre-possession inspections','Periodic monitoring','Repossession inspection','Periodic MIS updates'],['Tenant search','Rent collection and compliance','Legal, documentation and repossession matters']],
+  ['Periodic inspection & management',['Need-based periodic inspections','Monitoring','Repair and maintenance management','Periodic MIS updates'],['Coordination with vendors and service providers']]]}]},
+{id:'stakeholders',g:'Property care',ic:'users',name:'Stakeholder benefits',short:'Who benefits',blurb:'How inspection helps buyers, sellers, developers, agents and designers.',
+ lead:'A home inspection is a win-win for everyone in the property chain: buyers, sellers, developers, agents, interior designers, and the lenders, insurers and authorities who rely on accurate information.',
+ facts:['Buyers negotiate with evidence','Sellers fix small issues before they grow','Developers get third-party assurance'],
+ blocks:[{t:'stake'}]},
+{id:'hvac',g:'Energy & NDT',ic:'fan',name:'HVAC inspection',short:'HVAC inspection',blurb:'Heating, ventilation and AC checked for safety, efficiency and air quality.',
+ lead:'A comprehensive check of heating, ventilation and air conditioning systems for residential, commercial and industrial properties, finding hidden defects, energy losses and air quality problems before they get expensive.',
+ facts:['Thermal imaging of ducts and units','Airflow measurement and velocity audit','Indoor air quality assessment'],
+ blocks:[
+  {t:'chips',eb:'WHAT WE CHECK',h:'The whole system.',items:['Complete HVAC system','Air conditioning','Heating system','Ventilation assessment','Air ducts','Indoor air quality (IAQ)','Airflow measurement']},
+  {t:'cols',dark:1,eb:'THERMAL IMAGING',h:'What infrared reveals that eyes miss.',items:[{h:'Thermal findings',l:['Air leakage','Insulation defects','Blocked water in the AC','Refrigerant issues','Uneven cooling','Moisture intrusion and condensation','Energy loss']},{h:'Airflow audit',l:['Air velocity at each vent','Volume delivered','Distribution across the space']},{h:'Results',l:['Better system performance','Lower energy consumption','Longer equipment life']}]}
+ ]},
+{id:'solar',g:'Energy & NDT',ic:'sun',name:'Solar panel inspection',short:'Solar audit',blurb:'Hotspots, string performance, inverters and wiring, for maximum generation.',
+ lead:'Confirm your photovoltaic system runs safely, efficiently and close to its maximum generating capacity, through visual assessment, electrical testing, thermal imaging and performance evaluation.',
+ facts:['Infrared hotspot detection','String-level performance analysis','Detailed report with corrective actions'],
+ blocks:[
+  {t:'cards',eb:'CHECKLIST',h:'Six checks, panel to inverter.',items:[['Hotspots & cell defects','Infrared finds hotspots, bypassed cells and micro-cracks.'],['String performance','Voltage and current per string isolate shading and mismatch losses.'],['Inverter efficiency','Logs, conversion efficiency, MPPT tracking and alarm history.'],['DC wiring & earthing','Insulation, connector joints, earthing continuity and DC isolators.'],['Mounting structure','Frames, clamps and rails checked for corrosion and wind load.'],['Soiling & shading','Estimated yield loss and a recommended cleaning frequency.']]},
+  {t:'cards',dark:1,eb:'WHO IT\'S FOR',h:'Rooftops to MW-scale plants.',items:[['Residential owners','Verify the installer\'s promised performance.'],['Commercial & industrial plants','Drone-assisted thermal scans and string benchmarking.'],['Solar EPC contractors','Pre-commissioning audits before handover.'],['Banks & project finance','Independent energy yield verification.'],['Real estate developers','Rooftop performance for IGBC / GRIHA ratings.']]}
+ ]},
+{id:'energy-audit',g:'Energy & NDT',ic:'gauge',name:'Electrical utilities energy audit',short:'Energy audit',blurb:'Load analysis and power quality assessment to cut bills and improve safety.',
+ lead:'A scientific load analysis and power quality assessment for residential, commercial and industrial properties, to find wasted energy, reduce electricity bills and improve electrical safety.',
+ facts:['Savings quantified in kWh and ₹ per year','Ranked measures with payback periods','Baseline for IGBC, GRIHA and LEED'],
+ blocks:[
+  {t:'cards',eb:'WHAT WE CHECK',h:'Five areas of waste and risk.',items:[['Power quality','Voltage fluctuation, harmonics, power factor and neutral loading.'],['Distribution boards','Infrared scan for overloaded breakers and loose terminals.'],['Load profiling','Loggers record real consumption, peaks and idle loads.'],['Wiring condition','Cable sizing, insulation ageing, earthing and IS 732 compliance.'],['Lighting & equipment','Efficiency of lamps, motors and appliances, with replacement ROI.']]},
+  {t:'flow',dark:1,eb:'PROCESS',h:'Measure, map, flag, report.',items:[['Deploy','Power quality analysers, thermal cameras and sub-metering loggers.'],['Map','The full consumption profile: every circuit, feeder and load.'],['Flag','Every load performing below standard.'],['Report','Thermal images, load graphs, PF correction and an action plan.']]},
+  {t:'chips',eb:'WHO IT\'S FOR',h:'Anywhere power is a big bill.',items:['Residential complexes','Commercial offices','Industrial facilities','Hospitality and retail','Facility managers','Green building consultants']}
+ ]},
+{id:'gpr',g:'Energy & NDT',ic:'radar',name:'Ground penetrating radar (GPR)',short:'GPR survey',blurb:'See inside slabs, soil and concrete before you drill or dig.',
+ lead:'GPR is a non-destructive testing method that uses high-frequency electromagnetic waves to detect and map utilities, pipes and structural elements hidden underground or inside concrete, without damaging anything.',
+ facts:['Locates features 30+ feet deep','Real-time view into slabs and soil','Digital reports with images'],
+ blocks:[
+  {t:'flow',eb:'HOW IT WORKS',h:'Six stages from signal to report.',items:[['Transmit','Radar pulses sent into the ground or slab.'],['Reflect','Signals bounce back off buried objects.'],['Receive','Return signals are collected.'],['Process','Data is processed into readable scans.'],['Interpret','Engineers interpret what lies below.'],['Report','Results and reporting with images.']]},
+  {t:'cols',dark:1,eb:'BENEFITS',h:'Drill and dig with confidence.',items:[{h:'Safety',l:['100% non-destructive, no digging','Avoids cutting live cables or utility pipes','Safe for existing structures']},{h:'Planning',l:['Locates pipes, cables and reinforcement first','On-site mapping of conduits and pipes','Supports engineering and maintenance decisions']},{h:'Savings',l:['Fewer construction risks and delays','Lower repair costs','Fast, high-accuracy mapping']}]},
+  {t:'chips',eb:'APPLICATIONS',h:'Buildings to infrastructure.',items:['Residential, commercial and industrial buildings','Hospitals','Schools and universities','Bridges and flyovers','Highways and roads','Airports','Metro and railway projects','Warehouses','Shopping malls','Solar plants']}
+ ]}
+];
+const TAG={'home-inspection':'150+ point checkup',moisture:'Thermal leak detection',electrical:'Wiring, earthing, hotspots',construction:'Quality audits for developers',nri:'Remote care for owners abroad',stakeholders:'Buyers, sellers, builders',hvac:'Cooling, airflow, air quality',solar:'Hotspots and string output','energy-audit':'Cut waste and bills',gpr:'See inside slabs and soil'};
+const groups=['Inspections','Property care','Energy & NDT'];
+
+/* ---------- stakeholders ---------- */
+const ST=[
+ ['Home buyers & owners','Buy with your eyes open.',['A home is one of the biggest investments of your life; know it\'s solid and safe','Fewer unpleasant surprises after you move in','Use findings to negotiate price or ask for repairs','See necessary repairs and unforeseen costs before you buy','Plan maintenance, future expenses and renovations']],
+ ['Developers & builders','A third-party quality audit on your behalf.',['Senior management can\'t watch every site, so we do','Less reliance on contractors, supervisors and floor managers','Quality control over contractor work saves money and effort','Assurance on RERA\'s 5-year defect liability from possession','Adds to project value, credibility and brand']],
+ ['Home sellers','Fix small issues before they become big ones.',['Avoid large unplanned costs when defects damage interiors','Spending roughly 0.5–1% of value on repairs can extend property life and slow depreciation','A stronger selling position and better bargaining power','Root-cause fixes protect your reputation; cosmetic ones don\'t']],
+ ['Agents & brokers','Credibility that earns referrals.',['Build buyer confidence and discuss pros and cons openly','Make sellers aware of their property\'s condition','Recommend repairs that help both sides negotiate','Look more professional and win referrals']],
+ ['Interior designers','Design on a sound base.',['Understand the condition of structure and components first','Thermal imaging detects hidden damp before you furnish','Protect the longevity of your work and satisfy owners']]
+];
+
+/* ---------- cases / reviews / posts ---------- */
+const CASES=[
+ {big:'85%',bl:'repair cost saved',meta:'9 FEB 2019 · HIGH-RISE APARTMENT',h:'Complex damp & seepage problem resolved',p:'Recurring damp on a master bedroom wall, with peeling paint and mould.',m:'Thermal imaging',f:'Moisture travelled about 4 m horizontally from a defective pipe joint in the adjacent bathroom.',o:'A targeted, localised repair instead of breaking out the whole bathroom wall.'},
+ {big:'150+',bl:'point visual & thermal audit',meta:'14 NOV 2021 · GATED VILLA COMMUNITY',h:'Pre-possession audit for a luxury villa',p:'Structural cracks of unknown cause and a failed terrace waterproofing membrane.',m:'150+ point visual and thermal inspection',f:'Water pooling and un-grouted drainage outlets.',o:'The builder fixed every defect under warranty before the owner signed off.'},
+ {big:'18%',bl:'drop in monthly HVAC power',meta:'20 AUG 2022 · COMMERCIAL IT PARK',h:'Office HVAC & energy loss assessment',p:'High energy bills and uneven cooling across conference floors.',m:'Infrared duct inspection',f:'Air leakage at connections in the primary ceiling plenum.',o:'Duct joints sealed.'}
+];
+const REV=[
+ ['Priyanka Jalan','Home buyer · Kolkata','Her pre-purchase inspection found hidden seepage and electrical problems. The report helped her negotiate and get issues fixed before moving in.','Best money spent!'],
+ ['Mayur Trebrewal','Property investor · Mumbai','After years of seepage, thermal imaging located the exact source without breaking any walls, making the repair targeted and affordable.'],
+ ['Swajan Datta','Homeowner · Pune','A pre-handover inspection uncovered hollow tiles, electrical anomalies and moisture infiltration the builder hadn\'t disclosed, saving him from a costly mistake.'],
+ ['Vivek Jaiswal','New home buyer · Hyderabad','Over 40 defects documented with photos and ranked by severity. The builder had to fix everything before handover.'],
+ ['Sanjeev Gupta','Corporate client · Delhi','Thermal imaging found overheated electrical panels in his office complex before they could fail. A knowledgeable team and a clear report.']
+];
+const POSTS=[
+ ['TECHNICAL INSIGHTS · 12 FEB 2022','How home inspection solves the problems of waterproofing companies','Thermal imaging and pinless moisture meters locate concealed leaks, saving waterproofing contractors time and replacing guesswork with evidence.','Classic Solution Editorial'],
+ ['SAFETY & MAINTENANCE · 15 OCT 2022','Understanding electrical safety and thermal anomalies at home','Overloaded circuits and loose terminals give off heat you can\'t see. Left unchecked, they can lead to electrical fires; thermal imaging makes them visible.','Electrical Audit Division'],
+ ['HOME BUYING GUIDE · 28 JAN 2023','Why pre-handover inspection is critical for new apartment buyers','Inspecting before final possession can save buyers large sums on repairs that would otherwise surface after handover, when they\'re harder to claim.','Classic Solution Team']
+];
+const NEWS=[
+ ['ALLIANCE','Strategic alliance with Magicbricks','Buyers on the portal can add visual inspections to their cart and receive third-party structural and moisture scan reports.'],
+ ['COLLABORATION','Waterproofing collaboration with Pidilite (Dr. Fixit)','Our engineers locate leaks with thermal imaging; Dr. Fixit certified applicators carry out the repairs.'],
+ ['RECOGNITION · NOV 2020','Recognised by Startup India','Classic Solution received Startup India recognition.'],
+ ['REGULATION','RERA regulators push for quality checks','State authorities such as MahaRERA and K-RERA are moving towards periodic quality checks and holding developers liable for structural stability.']
+];
+const GAL=[['Thermal imaging – electrical panel scan','thermal','bolt','68.4°C'],['Electrical hotspot detection – switchboard','electrical','bolt','54.1°C'],['Stair & structural safety check','property','build',''],['Moisture intrusion – wall dampness scan','moisture','drop','15.2°C','img/s-thermal-sm.jpg'],['Exhaust systems inspection','property','fan',''],['Countertop & cabinet quality check','property','tile',''],['Kitchen cabinets & fixture assessment','property','list',''],['Air conditioning – HVAC scan','thermal','fan','12.8°C'],['Property health audit – building exterior','property','office',''],['Portfolio – full property report','property','doc',''],['Pre-purchase assessment scope','electrical','eye',''],['Ceiling corner seepage','moisture','drop','','img/s-damp-sm.jpg'],['Leak source – close-up thermal','thermal','drop','11.9°C','img/s-cu-thermal-sm.jpg'],['After repair – dry and clean','property','check','','img/s-clean-sm.jpg']];
+const RERA=[
+ ['Defect liability: 5 years from possession','Developers must fix structural defects, quality issues or workmanship faults reported within 5 years of possession, free of charge and within 30 days of notice. Buyers may be compensated if they don\'t.'],
+ ['70% of advances held in escrow','Developers deposit 70% of customer advances in a separate project account. Withdrawals are certified in proportion to completion, with annual audits by a practising CA.'],
+ ['Sale on RERA carpet area','Excludes external walls, balconies and open terraces; includes internal partition walls.'],
+ ['No plan changes without consent','Sanctioned plans or structural designs can\'t be altered after bookings without written consent from at least two-thirds of buyers.'],
+ ['Same delay interest for both sides','Buyers and promoters face the same interest rate on delays: SBI\'s highest MCLR plus 2%.'],
+ ['Projects and agents must register','Projects register before launch and publish layout plans, timelines and costs. Agents register with state RERA and can\'t advertise unregistered projects.']
+];
+
+/* ---------- render ---------- */
+const svcCard=s=>`<a class="tile" href="#${s.id}"><div class="ic">${I[s.ic]}</div><h3>${s.name}</h3><p>${s.blurb}</p><span class="more">Learn more ${sv(P.arrow,'#D31145',16)}</span></a>`;
+document.getElementById('homeSvc').innerHTML=S.filter(s=>s.id!=='stakeholders').slice(0,6).map(svcCard).join('');
+document.getElementById('svcAll').innerHTML=groups.map(g=>`<div style="display:flex;flex-direction:column;gap:20px"><div class="eb">${g.toUpperCase()}</div><div class="grid">${S.filter(s=>s.g===g).map(svcCard).join('')}</div></div>`).join('');
+document.getElementById('megaMenu').innerHTML=groups.map(g=>`<div><h4>${g.toUpperCase()}</h4>${S.filter(s=>s.g===g).map(s=>`<a href="#${s.id}">${sv(P[s.ic],'#D31145',20)}<div>${s.short}<span>${TAG[s.id]}</span></div></a>`).join('')}</div>`).join('');
+document.getElementById('drawerSvc').innerHTML='<a href="#services">All services</a>'+S.map(s=>`<a href="#${s.id}">${s.short}</a>`).join('');
+document.getElementById('ftA').innerHTML=S.filter(s=>s.g!=='Energy & NDT').map(s=>`<a href="#${s.id}">${s.short}</a>`).join('');
+document.getElementById('ftB').innerHTML=S.filter(s=>s.g==='Energy & NDT').map(s=>`<a href="#${s.id}">${s.short}</a>`).join('')+'<a href="#services">All services</a>';
+const caseHTML=c=>`<article class="case"><div class="top"><b>${c.big}</b><span>${c.bl}</span></div><div class="body"><div class="meta">${c.meta}</div><h3>${c.h}</h3><dl><dt>Problem</dt><dd>${c.p}</dd><dt>Method</dt><dd>${c.m}</dd><dt>Found</dt><dd>${c.f}</dd><dt>Outcome</dt><dd>${c.o}</dd></dl></div></article>`;
+document.getElementById('homeCases').innerHTML=CASES.map(caseHTML).join('');
+document.getElementById('allCases').innerHTML=CASES.map(caseHTML).join('');
+const revHTML=r=>`<figure class="quote" style="margin:0">${r[3]?`<p style="font-family:'Space Grotesk',sans-serif;font-size:24px;color:#fff;font-weight:600">“${r[3]}”</p>`:''}<p>${r[2]}</p><figcaption class="who"><span class="av">${r[0].split(' ').map(w=>w[0]).join('')}</span><span><b>${r[0]}</b><span>${r[1]}</span></span></figcaption></figure>`;
+document.getElementById('rail').innerHTML=REV.map(revHTML).join('');
+document.getElementById('allRev').innerHTML=REV.map(revHTML).join('');
+document.getElementById('posts').innerHTML=POSTS.map(p=>`<article class="post"><div class="meta">${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p><div class="by">${p[3]}</div></article>`).join('');
+document.getElementById('news').innerHTML=NEWS.map(p=>`<article class="post"><div class="meta">${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p></article>`).join('');
+document.getElementById('reraAcc').innerHTML=RERA.map((r,i)=>`<details${i?'':' open'}><summary>${r[0]}</summary><div class="b">${r[1]}</div></details>`).join('');
+const GOALS=['Become the leading home and commercial property inspection company in India','Be recognised as an industry leader in thermal imaging and NDT','Introduce AI-powered inspection and automated digital reporting','Expand across major Indian cities with trained, certified inspectors','Promote preventive maintenance to cut failures, costs and risks','Keep investing in advanced equipment and international certifications','Build long-term trust through honesty, professionalism and innovation','Support sustainable, energy-efficient buildings','Be the preferred partner for owners, developers, lenders, insurers and government'];
+document.getElementById('goals').innerHTML=GOALS.map((g,i)=>`<div class="tri" style="gap:10px"><div class="mono" style="color:var(--accL);font-size:13px">GOAL ${i+1}</div><p style="font-size:16.5px;color:#E1E9F2;line-height:1.5">${g}</p></div>`).join('');
+
+/* gallery */
+const GC={thermal:'radial-gradient(circle at 62% 42%,#FFCD28 0,#F5780A 14%,#D72D3C 28%,#8C0A8C 50%,#140B52 80%)',electrical:'radial-gradient(circle at 40% 55%,#FFF3B0 0,#FFCD28 10%,#F5780A 22%,#D72D3C 36%,#5A0A6E 62%,#140B52 90%)',moisture:'radial-gradient(ellipse at 55% 60%,#140B52 0,#3B0B7A 22%,#8C0A8C 42%,#D72D3C 62%,#F5780A 80%,#FFCD28 100%)',property:'linear-gradient(135deg,#003A6E,#002C54 60%,#001E3A)'};
+const GF=[['all','All photos'],['thermal','Thermal scans'],['electrical','Electrical'],['moisture','Moisture'],['property','Property checks']];
+document.getElementById('gal').innerHTML=GAL.map(g=>`<figure class="gi" data-cat="${g[1]}" style="margin:0"><div class="art" style="background:${GC[g[1]]}"><span class="tag">${g[1].toUpperCase()}</span>${g[4]?`<img src="${g[4]}" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`:sv(P[g[2]],'#fff',64)}${g[3]?`<span class="tmp">${g[3]}</span>`:''}</div><p>${g[0]}</p></figure>`).join('');
+const gt=document.getElementById('galTabs');
+gt.innerHTML=GF.map((f,i)=>`<button type="button" data-f="${f[0]}" aria-pressed="${!i}" ${i?'':'aria-selected="true"'}>${f[1]}</button>`).join('');
+gt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;gt.querySelectorAll('button').forEach(x=>{x.setAttribute('aria-pressed',x===b);x.setAttribute('aria-selected',x===b)});document.querySelectorAll('.gi').forEach(g=>g.hidden=!(b.dataset.f==='all'||g.dataset.cat===b.dataset.f));});
+
+/* stakeholder tabs (home + service page) */
+function stake(tabsEl,panelEl){
+  tabsEl.innerHTML=ST.map((s,i)=>`<button type="button" role="tab" aria-selected="${!i}" data-i="${i}">${s[0]}</button>`).join('');
+  const show=i=>{const s=ST[i];tabsEl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.i==i));panelEl.innerHTML=`<div style="display:flex;flex-direction:column;gap:12px"><div class="eb">FOR ${s[0].toUpperCase()}</div><h3>${s[1]}</h3><div><a class="btn line" href="#contact">Book an inspection</a></div></div><ul>${s[2].map(x=>`<li>${ck}<span>${x}</span></li>`).join('')}</ul>`;};
+  tabsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+  tabsEl.addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const bs=[...tabsEl.querySelectorAll('button')];let i=bs.indexOf(document.activeElement);i=(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length;bs[i].focus();show(i)});
+  show(0);
+}
+stake(document.getElementById('stTabs'),document.getElementById('stPanel'));
+
+/* service page builder */
+const svcView=document.getElementById('svcView');
+function blockHTML(b,s){
+  const cls=b.dark?'band navy':(b.t==='chips'||b.t==='pkgs'?'band white':'band');
+  const head=b.h?`<div class="head"><div class="eb">${b.eb}</div><h2 class="t2">${b.h}</h2></div>`:'';
+  let body='';
+  if(b.t==='cols')body=`<div class="cols">${b.items.map(c=>`<div class="${b.dark?'tri':'tile'}" style="gap:14px"><h3 style="font-size:20px">${c.h}</h3>${li(c.l)}</div>`).join('')}</div>`;
+  if(b.t==='flow')body=`<div class="flow">${b.items.map((x,i)=>`<div class="fs"><div class="n">0${i+1}</div><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>`;
+  if(b.t==='cards')body=`<div class="grid">${b.items.map(x=>b.dark?`<div class="tri" style="gap:8px"><h3 style="font-size:19px">${x[0]}</h3><p style="color:var(--soft);font-size:15px">${x[1]}</p></div>`:`<div class="tile"><h3 style="font-size:19px">${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>`;
+  if(b.t==='chips')body=`<div class="chips">${b.items.map(x=>`<span>${x}</span>`).join('')}</div>`;
+  if(b.t==='pkgs')body=`<div class="grid">${b.items.map(p=>`<div class="pkg"><h3>${p[0]}</h3><h4>CORE</h4>${li(p[1])}<h4>SUPPORT</h4>${li(p[2])}</div>`).join('')}</div>`;
+  if(b.t==='stake')return `<section class="band white"><div class="wrap"><div class="head"><div class="eb">BY STAKEHOLDER</div><h2 class="t2">Choose your role.</h2></div><div class="tabs" role="tablist" id="stTabs2"></div><div class="tabpanel" role="tabpanel" id="stPanel2"></div><p class="note">Banks and lenders, insurers, government and building departments also rely on independent inspection data.</p></div></section>`;
+  if(b.t==='compare')return `<section class="band white"><div class="wrap"><div class="split"><div class="head"><div class="eb">TRY IT</div><h2 class="t2">Drag to see what our camera sees.</h2><p class="lead">The same corner: visible damage on the left, the thermal view on the right. The coldest spot marks where water enters, and a faint cold line follows the concealed pipe.</p></div></div><div class="cmp" id="cmp"><img src="img/s-thermal.jpg" alt="Thermal view of the damp corner showing a cold purple patch"><img id="cmpTop" src="img/s-damp.jpg" alt="The damp corner as the eye sees it" style="clip-path:inset(0 50% 0 0)"><div class="h" id="cmpH"></div><span class="tg" style="left:14px">VISIBLE</span><span class="tg" style="right:14px">THERMAL</span><input type="range" min="0" max="100" value="50" aria-label="Compare visible and thermal view" id="cmpR"></div></div></section>`;
+  return `<section class="${cls}"><div class="wrap">${head}${body}</div></section>`;
+}
+function renderService(s){
+  const rel=S.filter(x=>x.g===s.g&&x.id!==s.id).concat(S.filter(x=>x.g!==s.g)).slice(0,3);
+  svcView.innerHTML=`<div class="phero"><div class="in"><div class="l"><div class="crumb"><a href="#home">Home</a> / <a href="#services">Services</a> / ${s.short}</div><div class="eb">${s.g.toUpperCase()}</div><h1>${s.name}</h1><p class="lead">${s.lead}</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#contact" data-svc="${s.id}">Book this inspection</a><a class="btn ghost" href="tel:+917600078862">Call 76000 78862</a></div></div><div class="facts"><div class="mono" style="font-size:12.5px;letter-spacing:.08em;color:var(--accL)">AT A GLANCE</div>${s.facts.map(f=>`<div>${ckG}<span>${f}</span></div>`).join('')}</div></div></div>`
+  +s.blocks.map(b=>blockHTML(b,s)).join('')
+  +`<section class="band"><div class="wrap"><div class="head"><div class="eb">RELATED SERVICES</div><h2 class="t2">Often booked together.</h2></div><div class="grid">${rel.map(svcCard).join('')}</div></div></section>`
+  +`<div class="ctaband"><div class="in"><h2>Book a ${s.short.toLowerCase()} with Classic Solution.</h2><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#contact" data-svc="${s.id}">Book now</a><a class="btn wa" href="https://wa.me/917600078862?text=${encodeURIComponent('Hi, I would like to book: '+s.name)}">WhatsApp us</a></div></div></div>`;
+  if(document.getElementById('stTabs2'))stake(document.getElementById('stTabs2'),document.getElementById('stPanel2'));
+  const r=document.getElementById('cmpR');
+  if(r){const set=()=>{document.getElementById('cmpTop').style.clipPath=`inset(0 ${100-r.value}% 0 0)`;document.getElementById('cmpH').style.left=r.value+'%'};r.addEventListener('input',set);set();}
+}
+
+/* ---------- contact form ---------- */
+const SVC_OPTS=['Property inspection','Moisture / damp / seepage detection','Thermal imaging inspection','Electrical hotspot detection','Construction finishing inspection','NRI property care','HVAC inspection','Solar panel inspection','Energy audit','GPR survey','Industrial inspection','Preventive maintenance consulting','Other'];
+const svcMap={'home-inspection':0,moisture:1,electrical:3,construction:4,nri:5,stakeholders:0,hvac:6,solar:7,'energy-audit':8,gpr:9};
+const sel=document.getElementById('fService');sel.innerHTML=SVC_OPTS.map(o=>`<option>${o}</option>`).join('');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a&&svcMap[a.dataset.svc]!=null)sel.selectedIndex=svcMap[a.dataset.svc];});
+const formWrap=document.getElementById('formWrap'),form=document.getElementById('bookForm');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('fName'),ph=document.getElementById('fPhone');
+  const okN=n.value.trim().length>1, okP=ph.value.replace(/\D/g,'').length>=10;
+  document.getElementById('l-name').classList.toggle('bad',!okN);document.getElementById('l-phone').classList.toggle('bad',!okP);
+  if(!okN){n.focus();return}if(!okP){ph.focus();return}
+  const v=id=>document.getElementById(id).value.trim();
+  const msg=`Hi Classic Solution, I'd like to book an inspection.\nName: ${v('fName')}\nPhone: ${v('fPhone')}${v('fEmail')?'\nEmail: '+v('fEmail'):''}\nService: ${v('fService')}${v('fCity')?'\nCity: '+v('fCity'):''}${v('fMsg')?'\nDetails: '+v('fMsg'):''}`;
+  const d=document.createElement('div');d.className='done';d.setAttribute('role','status');
+  d.innerHTML=`<div class="ic">${sv(P.check,'#D31145',26)}</div><h3>Thanks, ${esc(v('fName').split(' ')[0])}. Your request is ready.</h3><p style="color:var(--mut)">To reach our team right away, send it on WhatsApp. We're open Monday to Saturday, 9:30 AM to 7:30 PM.</p><a class="btn wa-btn" href="https://wa.me/917600078862?text=${encodeURIComponent(msg)}">Send on WhatsApp</a><p style="font-size:14px;color:var(--mut)">Or call <b>+91 76000 78862</b> · email <b>classicsolution931@gmail.com</b></p><button type="button" class="btn line" id="again">Edit details</button>`;
+  form.hidden=true;formWrap.appendChild(d);
+  d.querySelector('#again').onclick=()=>{d.remove();form.hidden=false;};
+});
+
+/* ---------- router ---------- */
+const views=[...document.querySelectorAll('.view')];
+const titles={home:'Classic Solution — Home and property inspection',services:'Services',about:'About',rera:'RERA guide',cases:'Case studies',insights:'Insights',gallery:'Gallery',reviews:'Reviews & clients',contact:'Contact'};
+let current='';
+function route(){
+  let h=(location.hash||'#home').slice(1);
+  let jump=null;
+  if(h==='about-internachi'){h='about';jump='internachi'}
+  const svc=S.find(s=>s.id===h);
+  let v=svc?'service':(titles[h]?h:'home');
+  if(svc)renderService(svc);
+  views.forEach(x=>x.hidden=x.dataset.view!==v);
+  document.title=svc?svc.short+' · Classic Solution':(v==='home'?titles.home:titles[v]+' · Classic Solution');
+  document.querySelectorAll('.nav [data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===(svc?'services':v)));
+  drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');
+  document.querySelector('.dd').classList.remove('open');
+  if(jump){requestAnimationFrame(()=>document.getElementById(jump).scrollIntoView())}else window.scrollTo(0,0);
+  current=v; document.body.classList.remove('instory'); if(v==='home'){geo=null;lastP=-1;measure();}
+}
+
+/* ---------- menus ---------- */
+const burger=document.getElementById('burger'),drawer=document.getElementById('drawer');
+burger.addEventListener('click',()=>{const o=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+const dd=document.querySelector('.dd'),ddBtn=document.getElementById('ddBtn');
+ddBtn.addEventListener('click',()=>{const o=dd.classList.toggle('open');ddBtn.setAttribute('aria-expanded',o)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){dd.classList.remove('open');drawer.classList.remove('open')}});
+document.addEventListener('click',e=>{if(!dd.contains(e.target))dd.classList.remove('open')});
+document.querySelectorAll('[data-rail]').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById('rail');r.scrollBy({left:(r.firstElementChild.offsetWidth+20)*+b.dataset.rail,behavior:'smooth'})}));
+document.getElementById('rail').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();document.querySelector(`[data-rail="${e.key==='ArrowRight'?1:-1}"]`).click()}});
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* ---------- scroll story ---------- */
+const track=document.getElementById('track'),stage=document.getElementById('stage');
+const $=id=>document.getElementById(id);
+const box=$('box'),cu=$('cu'),therm=$('therm'),fixedEl=$('fixed'),cam=$('cam'),pmask=$('pmask'),leak=$('leak'),dot=$('dot'),vlabel=$('vlabel'),prog=$('prog');
+const T={wet:$('tWet'),dry:$('tDry'),pipe:$('tPipe'),ring:$('tRing'),src:$('tSrc'),fix:$('tFix')};
+const cards=[...document.querySelectorAll('.card[data-c]')];
+const names=['What you see','Thermal scan','Find the source','Solved'],targets=[0,.40,.72,.96],bounds=[0,.13,.52,.79,1];
+const stepsEl=$('steps');
+stepsEl.innerHTML=names.map((n,i)=>`<button type="button" data-go="${targets[i]}" aria-label="Step ${i+1}: ${n}"><span>0${i+1}</span><em>${n}</em><div class="bar"><i></i></div></button>`).join('');
+const bars=[...stepsEl.querySelectorAll('.bar i')],sbtn=[...stepsEl.querySelectorAll('button')];
+function goTo(t){const r=track.getBoundingClientRect(),sh=stage.offsetHeight;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollBy({top:r.top-parseFloat(getComputedStyle(stage).top)+(r.height-sh)*t+2,behavior:reduce?'auto':'smooth'})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)goTo(+b.dataset.go)});
+/* render geometry (1920x1080 frames): leak point, pipe direction, reading spots */
+const A=16/9,SRC=[1076.4,464.1],LEAK=[1085,467],PIPEPT=[1160,442],WET=[905,600],DRY=[1560,770];
+const FX=SRC[0]/1920,FY=SRC[1]/1080;
+let geo=null;
+function layout(){
+  const W=stage.clientWidth,H=stage.clientHeight,mob=innerWidth<=760;
+  const Hv=mob?H*parseFloat(getComputedStyle(stage).getPropertyValue('--split')||.55):H;
+  let bw,bh,left,top;
+  if(mob){bh=Hv;bw=bh*A;if(bw<W){bw=W;bh=bw/A}left=Math.min(0,Math.max(W-bw,W/2-FX*bw));top=Math.min(0,Math.max(Hv-bh,Hv/2-FY*bh))}
+  else{bw=Math.max(W,H*A);bh=bw/A;left=Math.min(0,Math.max(W-bw,.62*W-FX*bw));top=Math.min(0,Math.max(H-bh,.5*H-FY*bh))}
+  for(const el of [box,cu]){el.style.width=bw+'px';el.style.height=bh+'px';el.style.left=left+'px';el.style.top=top+'px';el.style.transformOrigin=`${FX*bw}px ${FY*bh}px`}
+  geo={mob,W,Hv,bw,bh,left,top,ox:FX*bw,oy:FY*bh,k:bw/1920,smax:mob?2.4:2.6,vis0:-left/bw,vis1:(W-left)/bw};
+}
+const scr=(pt,s)=>[geo.left+geo.ox+s*(pt[0]*geo.k-geo.ox),geo.top+geo.oy+s*(pt[1]*geo.k-geo.oy)];
+function put(el,pt,s,o,tf){const[x,y]=scr(pt,s);el.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) ${tf||''}`;el.style.opacity=o.toFixed(3)}
+let lastP=-1,raf=0;
+function measure(){
+  if(current!=='home')return;
+  if(!geo)layout();
+  const r=track.getBoundingClientRect(),sh=stage.offsetHeight,top=parseFloat(getComputedStyle(stage).top)||0;
+  const total=r.height-sh;let p=total>0?(top-r.top)/total:0;p=Math.max(0,Math.min(1,p));
+  document.body.classList.toggle('instory',r.bottom>innerHeight*.6);
+  if(Math.abs(p-lastP)<.0003)return;lastP=p;
+  const cl=v=>Math.max(0,Math.min(1,v)),seg=(a,b)=>cl((p-a)/(b-a)),ease=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2,fade=(a,b)=>seg(a,a+.035)*(1-seg(b-.035,b)),lerp=(a,b,t)=>a+(b-a)*t;
+  /* camera moves */
+  const push=1+.06*ease(seg(0,.14)),zin=ease(seg(.52,.64)),zout=ease(seg(.78,.88));
+  const s=push*(1+(geo.smax-1)*zin*(1-zout));
+  box.style.transform=`scale(${s.toFixed(4)})`;cu.style.transform=`scale(${(s/3).toFixed(4)})`;
+  cu.style.opacity=(seg(.56,.62)*(1-seg(.78,.82))).toFixed(3);
+  /* thermal camera screen sweeps, then fills the view */
+  const fw=geo.mob?.27:.22,fh=fw*geo.bw*.75/geo.bh;
+  const x0=geo.mob?geo.vis0+fw/2+.01:geo.vis0+.68*(geo.vis1-geo.vis0);
+  const sw=ease(seg(.13,.34)),ex=ease(seg(.36,.46));
+  const cx=lerp(x0,FX+.03,sw),cy=FY+.14;
+  const L_=lerp(cx-fw/2,0,ex),T_=lerp(cy-fh/2,0,ex),R_=lerp(cx+fw/2,1,ex),B_=lerp(cy+fh/2,1,ex);
+  const camOn=seg(.11,.15);
+  if(camOn>0){therm.style.clipPath=`inset(${(T_*100).toFixed(3)}% ${((1-R_)*100).toFixed(3)}% ${((1-B_)*100).toFixed(3)}% ${(L_*100).toFixed(3)}% round ${(10*(1-ex)).toFixed(1)}px)`;therm.style.opacity=camOn<1&&ex===0?camOn.toFixed(3):1}
+  else{therm.style.clipPath='inset(0 100% 100% 0)'}
+  Object.assign(cam.style,{left:(L_*100)+'%',top:(T_*100)+'%',width:((R_-L_)*100)+'%',height:((B_-T_)*100)+'%',opacity:(camOn*(1-seg(.38,.44))).toFixed(3),margin:'-9px',boxSizing:'content-box'});
+  /* readings, pipe, leak */
+  const rd=seg(.45,.49)*(1-seg(.53,.56));put(T.wet,WET,s,rd,'translate(-12px,-50%)');put(T.dry,DRY,s,rd,'translate(-12px,-50%)');
+  pmask.setAttribute('stroke-dashoffset',(1-ease(seg(.62,.72))).toFixed(4));
+  leak.setAttribute('opacity',(seg(.70,.74)*(1-seg(.80,.83))).toFixed(3));
+  put(T.pipe,PIPEPT,s,seg(.69,.72)*(1-seg(.78,.81)),'translate(-50%,calc(-100% - 30px))');
+  const so=seg(.72,.75)*(1-seg(.80,.83));put(T.ring,LEAK,s,so);put(T.src,LEAK,s,so,'translate(-50%,44px)');
+  put(T.fix,LEAK,s,seg(.88,.93),'translate(-24px,-50%)');
+  fixedEl.style.opacity=seg(.80,.88).toFixed(3);
+  const ph=p<.13?0:p<.52?1:p<.79?2:3;
+  vlabel.textContent=['WHAT YOU SEE','THERMAL CAMERA VIEW','SOURCE LOCATED','AFTER REPAIR'][ph];
+  dot.style.background=['#F5F5F0','#F5780A','#FF4D2E','#2E9E5B'][ph];
+  prog.style.width=(p*100).toFixed(1)+'%';
+  [1-seg(.10,.14),fade(.13,.52),fade(.52,.79),seg(.79,.83)].forEach((o,i)=>{const c=cards[i];c.style.opacity=o.toFixed(3);c.style.visibility=o<.01?'hidden':'visible';c.style.pointerEvents=o>.5?'auto':'none'});
+  sbtn.forEach((b,i)=>b.setAttribute('aria-current',i===ph?'step':'false'));
+  bars.forEach((b,i)=>b.style.width=(cl((p-bounds[i])/(bounds[i+1]-bounds[i]))*100).toFixed(1)+'%');
+}
+const onScroll=()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;measure()})};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{geo=null;lastP=-1;onScroll()});
+addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
